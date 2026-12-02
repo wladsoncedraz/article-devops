@@ -70,3 +70,18 @@ documento principal do artigo completo.
 A entrada específica da atividade não inclui resumo, introdução, metodologia,
 resultados, considerações finais ou o apêndice PRISMA. A compilação deve ser
 conferida antes da submissão.
+
+## Atividade Avaliativa 2 — problema de pesquisa e objetivos
+
+A entrega isolada utiliza atividade-02.tex, em LaTeX/SBC, com o problema,
+o objetivo geral e cinco objetivos específicos. O conteúdo canônico está
+em secoes/01-problema-objetivos.tex, também incluído em
+secoes/01-introducao.tex; a contextualização completa da introdução
+do artigo permanece em desenvolvimento.
+
+- **Overleaf:** selecione atividade-02.tex em *Main document* e pdfLaTeX.
+- **Localmente:** latexmk -pdf atividade-02.tex.
+- **Artigo completo:** latexmk -pdf main.tex.
+
+O protocolo de trabalho acadêmico do projeto encontra-se em
+docs/academic-workflow.md e é referenciado por AGENTS.md.
