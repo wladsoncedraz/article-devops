@@ -1,6 +1,44 @@
-% 1. Introdução — EM DESENVOLVIMENTO.
-% Contextualização completa e justificativa permanecem pendentes no artigo.
-% O problema e os objetivos são mantidos em fonte única, reutilizada na Atividade 2.
+% 1. Introdução — contextualização e problema; fonte única do problema e objetivos.
+% Mantido também em atividade-04.tex (Atividade Avaliativa 4).
 \section{Introdução}\label{sec:introducao}
 
+A entrega frequente de sistemas digitais depende da integração entre o trabalho
+de desenvolvimento e o de operações. A cultura DevOps trata essa integração como
+um conjunto de práticas de automação, colaboração e compartilhamento de
+responsabilidades, e não apenas como adoção de ferramentas \cite{azad2023,amaro2026}.
+À medida que as entregas se tornam mais frequentes e as arquiteturas se distribuem
+em contêineres e microsserviços, acompanhar o comportamento dos sistemas em
+produção passa a ser necessário para investigar falhas e orientar ajustes
+\cite{kosinska2023,alongi2022}. A observabilidade organiza esse acompanhamento a
+partir de métricas, logs e rastreamentos distribuídos \cite{giamattei2024}.
+
+No setor público, essa dinâmica se soma a restrições próprias, como sistemas
+legados, estruturas burocráticas e exigências legais de governança e de proteção
+de dados. As barreiras organizacionais, técnicas e humanas à transformação digital
+governamental aparecem com frequência na literatura \cite{figueredo2026}. No
+Brasil, a Lei n.º 14.129/2021 prevê o monitoramento da qualidade dos serviços
+públicos \cite{brasil2021}, o Decreto n.º 12.069/2024 trata da robustez das
+estruturas tecnológicas do Governo Digital \cite{brasil2024} e a LGPD disciplina o
+tratamento de dados pessoais \cite{brasil2018}. Os estudos de caso disponíveis
+em organizações públicas mostram resultados percebidos e também limites de
+transferência: um caso neerlandês de alinhamento entre contexto e capacidades
+DevOps \cite{plant2025} e um caso finlandês de implantação contínua em um projeto
+greenfield \cite{linjama2026}.
+
+Esses estudos tratam das dimensões técnica, organizacional e normativa em contextos
+distintos. Nos estudos selecionados, a relação entre observabilidade e ganhos
+operacionais em órgãos públicos brasileiros não está demonstrada de forma causal.
+Permanece, portanto, uma lacuna de demonstração empírica nesse recorte. A
+contribuição pretendida é organizar o que a literatura selecionada sustenta sobre
+essa relação, distinguindo o que foi observado em organizações públicas, o que
+decorre de fundamentos técnicos gerais e o que é inferência teórica.
+
+Com esse enquadramento, o problema e os objetivos da pesquisa são apresentados a
+seguir.
+
 \input{secoes/01-problema-objetivos}
+
+A Seção~\ref{sec:revisao} reúne a fundamentação em três eixos: cultura DevOps,
+observabilidade e Administração Pública. A Seção~\ref{sec:metodologia} descreve os
+critérios de elegibilidade e o processo de seleção, e a Seção~\ref{sec:resultados}
+registra os estudos aprovados, excluídos e não recuperados.
