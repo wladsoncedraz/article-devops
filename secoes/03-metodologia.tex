@@ -1,28 +1,46 @@
 % =====================================================================
-%  3. Metodologia — EM ANDAMENTO
-%  PRISMA 2020: critérios de elegibilidade (item 5) e seleção (item 8).
-%  PENDENTE: documentar bases, datas, estratégias de busca e os detalhes
-%  operacionais da triagem, incluindo revisores e resolução de divergências.
+%  3. Metodologia — Atividade Avaliativa 3.
+%  Escrita a partir das recomendações dos três grupos de avaliação
+%  (Metodologista, Estatístico, Escolar, Replicador).
+%  Só entra o que está documentado no próprio manuscrito e nas referências.
+%  Itens que dependem de registros ainda não consolidados aparecem como
+%  "não documentado nesta versão", e não são descritos como realizados.
 % =====================================================================
 \section{Metodologia}\label{sec:metodologia}
 
-O checklist PRISMA 2020 é utilizado como diretriz de relato da revisão
-\cite{page2021prisma}. Os critérios de elegibilidade, o registro das
-decisões de seleção e o uso de fontes complementares são descritos a seguir.
+\subsection{Desenho do estudo}\label{sec:desenho}
 
-\subsection{Critérios de elegibilidade dos estudos}\label{sec:criterios}
+Trata-se de uma revisão bibliográfica de síntese narrativa e interpretativa, sobre
+estudos científicos publicados entre 2020 e 2026. Não há coleta de dados primários
+nem participantes, e a unidade de análise é a publicação. O relato segue o checklist
+PRISMA 2020 como diretriz \cite{page2021prisma}. Não há meta-análise, de modo que
+medidas de efeito agregadas, testes de heterogeneidade e análise de sensibilidade
+por síntese quantitativa não se aplicam a este desenho.
 
-Foram estabelecidos critérios de inclusão e exclusão com o objetivo de
-selecionar publicações pertinentes à investigação da observabilidade
-aplicada à cultura DevOps no contexto da Administração Pública.
+A síntese distingue três tipos de afirmação: achados observados em organizações
+públicas, fundamentos técnicos gerais e inferências teóricas. Essa distinção
+orienta a extração e a redação da Seção~\ref{sec:resultados}.
 
-Como critérios de inclusão, consideraram-se artigos científicos publicados
-entre 2020 e 2026, nos idiomas português ou inglês, que abordassem
-fundamentos, práticas, capacidades ou desafios relacionados a DevOps,
-observabilidade ou transformação digital no setor público, apresentando
-contribuições relevantes para os objetivos da pesquisa
-(Tabela~\ref{tab:inclusao}). Os artigos devem atender a todos os critérios
-pertinentes.
+\subsection{Critérios de elegibilidade}\label{sec:criterios}
+
+Os critérios de inclusão são aplicados por eixo temático da fundamentação. O eixo
+é o que define o vínculo exigido de cada publicação:
+
+\begin{itemize}
+  \item \textbf{Eixo 1 — cultura DevOps} (Seção~\ref{sec:devops}): o estudo trata de
+  fundamentos, práticas ou capacidades de DevOps. Não se exige vínculo com o setor
+  público.
+  \item \textbf{Eixo 2 — observabilidade} (Seção~\ref{sec:observabilidade}): o estudo
+  trata de observabilidade, métricas, logs ou rastreamentos em aplicações ou
+  infraestrutura. Não se exige vínculo com o setor público.
+  \item \textbf{Eixo 3 — Administração Pública} (Seção~\ref{sec:setor-publico}): o
+  estudo trata de DevOps, observabilidade ou transformação digital em organizações
+  públicas. Este é o único eixo que exige esse vínculo.
+\end{itemize}
+
+Os critérios de inclusão estão na Tabela~\ref{tab:inclusao}. Um estudo é incluído
+quando atende a CI1, CI2 e ao critério CI3 do eixo a que pertence, e contribui de
+forma identificável para o eixo (CI4).
 
 \begin{table}[htbp]
 \centering
@@ -34,18 +52,16 @@ pertinentes.
 \midrule
 CI1 & Artigos científicos publicados entre 2020 e 2026. \\
 CI2 & Publicações em português ou inglês, com texto integral acessível. \\
-CI3 & Estudos relacionados a DevOps, observabilidade ou transformação digital
-      na Administração Pública. \\
-CI4 & Estudos com contribuições relevantes e complementares aos eixos da
-      revisão. \\
+CI3 & Estudo que trate de um dos eixos da revisão. Para o Eixo 3, o estudo deve
+      tratar de organizações públicas ou de transformação digital governamental. \\
+CI4 & Contribuição identificável para a resposta de pelo menos um objetivo
+      específico. \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
-Foram definidos como critérios de exclusão estudos sem aderência aos eixos
-temáticos, publicações restritas a soluções técnicas específicas sem
-contribuição identificável para a síntese proposta, trabalhos fora do
-recorte estabelecido e registros duplicados (Tabela~\ref{tab:exclusao}).
+Os critérios de exclusão estão na Tabela~\ref{tab:exclusao}. Um estudo é excluído
+quando se enquadra em um dos códigos abaixo, e o código é registrado na Tabela~\ref{tab:reprovados}.
 
 \begin{table}[htbp]
 \centering
@@ -55,43 +71,134 @@ recorte estabelecido e registros duplicados (Tabela~\ref{tab:exclusao}).
 \toprule
 \textbf{Código} & \textbf{Critério} \\
 \midrule
-CE1 & Estudos sem aderência suficiente ao problema de pesquisa. \\
-CE2 & Estudos com abordagem técnica muito específica, fora do recorte
-      adotado. \\
-CE3 & Estudos com contribuições predominantemente sobrepostas às de outros
-      trabalhos priorizados, sem acréscimo considerado essencial à síntese. \\
-CE4 & Publicações fora dos critérios de período, idioma ou tipo de
-      documento. \\
+CE1 & Estudo sem aderência ao problema de pesquisa. \\
+CE2 & Estudo restrito a uma solução técnica específica, sem análise da adoção de
+      observabilidade. \\
+CE3 & Conteúdo substancialmente coberto por outro estudo já aprovado no mesmo eixo,
+      sem acréscimo ao objetivo específico. A sobreposição deve ser identificada
+      pelo nome do outro estudo. \\
+CE4 & Fora de período, idioma ou tipo de documento previstos em CI1 e CI2. \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
-Os estudos aprovados apoiam os três eixos da fundamentação teórica:
-cultura DevOps (Seção~\ref{sec:devops}), observabilidade de aplicações e
-infraestrutura (Seção~\ref{sec:observabilidade}) e DevOps e observabilidade
-na Administração Pública (Seção~\ref{sec:setor-publico}).
-
 \subsection{Processo de seleção}\label{sec:processo-selecao}
 
-A seleção foi orientada pela pertinência dos estudos à questão de pesquisa,
-considerando suas contribuições conceituais, técnicas e organizacionais. As decisões documentadas
-e suas justificativas são apresentadas na Seção~\ref{sec:avaliacao}.
-Nesse registro, as publicações com texto integral não recuperado são
-distinguidas dos estudos excluídos por inadequação ao recorte adotado.
+A seleção aplicou CI1–CI4 e CE1–CE4 às publicações identificadas. As decisões
+registradas são de três tipos: aprovada, excluída com código de exclusão, e texto
+integral não recuperado. Essa última categoria não é exclusão por mérito: o estudo
+não foi avaliado quanto ao conteúdo e, por isso, não entra no conjunto aprovado.
 
-% PRISMA 2020, item 8: o relato acima é parcial. Ainda é necessário informar
-% como os critérios foram aplicados, quantos revisores participaram, se
-% trabalharam independentemente e como eventuais divergências foram resolvidas.
+O fluxo consolidado das decisões está na Figura~\ref{fig:prisma}. Os quantitativos
+de identificação e de triagem ainda não estão consolidados nesta versão, e por isso
+aparecem como pendentes no fluxograma.
 
-\subsection{Uso de referências complementares}\label{sec:fontes-complementares}
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  node distance=0.55cm and 0.9cm,
+  box/.style={rectangle, draw, rounded corners=2pt, align=center,
+              font=\footnotesize, text width=4.9cm, inner sep=4pt},
+  pend/.style={box, dashed},
+  arr/.style={-{Stealth[length=2.2mm]}, thick}
+]
+\node[pend] (id) {Registros identificados nas buscas\\\emph{[não consolidado nesta versão]}};
+\node[pend, below=of id] (tri) {Registros triados por título e resumo\\\emph{[não consolidado nesta versão]}};
+\node[box, below=of tri] (el) {Publicações avaliadas para elegibilidade\\(9 + 3 + 2)};
+\node[box, right=2.4cm of el, text width=4.4cm] (ex) {Excluídas (3): CE2 (2), CE3 (1)\\(Tabela~\ref{tab:reprovados})};
+\node[box, below left=0.6cm and 0.1cm of el] (ok) {Incluídas (9)\\(Tabela~\ref{tab:aprovados})};
+\node[box, below right=0.6cm and 0.1cm of el, text width=4.4cm] (nr) {Texto integral não recuperado (2)\\(Tabela~\ref{tab:nao-recuperados})};
+\draw[arr] (id) -- (tri);
+\draw[arr] (tri) -- (el);
+\draw[arr] (el) -- (ex);
+\draw[arr] (el.south) -- (ok.north);
+\draw[arr] (el.south) -- (nr.north);
+\end{tikzpicture}
+\caption{Fluxo das decisões de seleção. Linhas tracejadas indicam etapas ainda não
+consolidadas.}\label{fig:prisma}
+\end{figure}
 
-Gomes, Rego e Trinta~\citeano{gomes2025} foram consultados exclusivamente
-pelo resumo editorial, como referência conceitual complementar à
-fundamentação teórica da Seção~\ref{sec:setor-publico}. O texto integral
-não foi recuperado, de modo que o estudo permanece fora do conjunto dos
-nove estudos aprovados e não é contabilizado como incluído na revisão.
-As atribuições a essa fonte restringem-se às informações verificáveis no
-resumo, sem análise de métodos ou resultados que dependam da leitura
-integral.
+Os nove estudos aprovados compõem o corpus da revisão (Tabela~\ref{tab:aprovados},
+na Seção~\ref{sec:resultados}). Os três estudos excluídos e os dois sem texto integral
+estão registrados na mesma seção, com seus códigos e justificativas.
+
+\subsection{Fontes complementares}\label{sec:fontes-complementares}
+
+Gomes, Rego e Trinta~\citeano{gomes2025} foram consultados exclusivamente pelo resumo
+editorial, como referência conceitual complementar à fundamentação da Seção~\ref{sec:setor-publico}.
+O texto integral não foi recuperado. Por isso, o estudo permanece fora do conjunto
+dos nove aprovados e não é contabilizado na revisão. Atribuições a essa fonte se
+limitam ao que o resumo informa. Kumar et al.~\citeano{kumar2025} também não tiveram
+texto integral recuperado e não integram o corpus.
+
+A legislação brasileira, citada como contexto normativo, não é contada entre os
+estudos. Compõem essa fonte a Lei n.º 13.709/2018 \cite{brasil2018}, a Lei n.º
+14.129/2021 \cite{brasil2021} e o Decreto n.º 12.069/2024 \cite{brasil2024}.
+
+\subsection{Extração e síntese}\label{sec:extracao}
+
+Para cada um dos nove estudos aprovados, a extração registra o tipo de desenho, o
+contexto e a prática estudada, o achado relatado, a fonte efetivamente lida e a força
+da inferência que o texto permite. A Tabela~\ref{tab:matriz} organiza essas
+informações pelos eixos. A síntese é apresentada por objetivo específico.
+
+\begin{table}[htbp]
+\centering
+\caption{Desenho e eixo dos estudos aprovados}\label{tab:matriz}
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3.6cm}>{\raggedright\arraybackslash}p{3.2cm}>{\raggedright\arraybackslash}p{1.8cm}X@{}}
+\toprule
+\textbf{Estudo} & \textbf{Desenho declarado} & \textbf{Eixo} & \textbf{Fonte da classificação} \\
+\midrule
+\cite{giamattei2024} & Revisão sistemática de literatura cinzenta & 2 & Título \\
+\addlinespace
+\cite{azad2023} & Revisão sistemática de literatura & 1 & Título \\
+\addlinespace
+\cite{amaro2025} & Mapeamento sistemático & 1 & Título \\
+\addlinespace
+\cite{figueredo2026} & Revisão sistemática & 3 & Texto (§2.3.2) \\
+\addlinespace
+\cite{amaro2026} & Estudo de caso & 1 & Título \\
+\addlinespace
+\cite{plant2025} & \emph{Action Design Research}, estudo longitudinal de 13 meses & 3 & Texto (§2.3.1) \\
+\addlinespace
+\cite{linjama2026} & Estudo de caso qualitativo & 3 & Texto (§2.3.1) \\
+\addlinespace
+\cite{kosinska2023} & Mapeamento sistemático & 2 & Título \\
+\addlinespace
+\cite{alongi2022} & Relato de experiência & 2 & Título \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Cinco dos nove estudos são revisões. Os quatro restantes são primários, e dois deles
+são do setor público (Plant et al. e Linjama e Granlund). A síntese precisa indicar
+esse peso desigual quando apresentar um achado.
+
+\subsection{Avaliação de qualidade e risco de viés}\label{sec:qualidade}
+
+Não foi aplicado instrumento de avaliação de qualidade ou de risco de viés aos nove
+estudos nesta versão. A recomendação do grupo Metodologista é aplicar AMSTAR 2 às
+cinco revisões e instrumento específico aos primários. Essa etapa depende da leitura
+integral de cada estudo, e por isso fica pendente. Até a conclusão dela, as
+afirmações da síntese sobre cada estudo são condicionadas ao nível de leitura
+indicado na Tabela~\ref{tab:matriz}.
+
+\subsection{Limitações do método}\label{sec:limitacoes-metodo}
+
+\begin{itemize}
+  \item As bases consultadas, as estratégias de busca, as datas de busca e o número de
+  registros identificados por base não estão documentados nesta versão.
+  \item O número de revisores em cada etapa, a independência entre eles e a regra de
+  resolução de divergências não estão documentados nesta versão.
+  \item Não há protocolo registrado anteriormente à seleção.
+  \item A exclusão de Gall e Pigni por CE3 ainda precisa indicar o outro estudo
+  sobreposto.
+  \item O estudo de Gomes et al. e o de Kumar et al. não foram lidos integralmente.
+\end{itemize}
+
+Essas limitações impedem reproduzir a seleção a partir deste texto. Por isso, o corpus
+deve ser lido como o conjunto de estudos aprovados, e não como a totalidade da
+literatura sobre o tema.
 
 \FloatBarrier
