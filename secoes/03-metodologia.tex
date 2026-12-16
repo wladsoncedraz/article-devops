@@ -1,5 +1,7 @@
 % Atividade Avaliativa 3 — contribuição de Wellington Adilson Dorado.
 % Fonte compartilhada por main.tex e atividade-03.tex.
+% Remissões ao artigo com numeração de apoio na entrega avulsa.
+\newcommand{\secaoArtigo}[2]{\ifdefined\artigoCompleto\ref{#1}\else#2\fi}
 \section{Metodologia}\label{sec:metodologia}
 
 \subsection{Caracterização e desenho do estudo}\label{sec:desenho}
@@ -18,6 +20,9 @@ O relato metodológico adota como diretriz as recomendações do checklist PRISM
 de delineamentos analisados, não há meta-análise; consequentemente, medidas de
 efeito agregadas, testes estatísticos de heterogeneidade e análises de sensibilidade
 por síntese quantitativa não se aplicam a este desenho.
+A análise parte das publicações reunidas pelo grupo. O conjunto documentado permite reconstruir decisões de elegibilidade,
+mas não estimar a cobertura das buscas. O ano de 2026 delimita o período
+de publicação elegível e não indica cobertura de todo o ano.
 
 Na condução da análise e da síntese, distinguem-se explicitamente três categorias de
 afirmação: (i) achados empíricos observados diretamente em organizações públicas;
@@ -35,14 +40,14 @@ da fundamentação teórica do artigo, sendo o eixo o elemento que define o vín
 exigido de cada publicação:
 
 \begin{itemize}
-  \item \textbf{Eixo 1 -- Cultura DevOps (Seção 2.1):} o estudo aborda fundamentos,
+  \item \textbf{Eixo 1 -- Cultura DevOps (Seção~\secaoArtigo{sec:devops}{2.1}):} o estudo aborda fundamentos,
   práticas, fatores críticos de sucesso ou capacidades de DevOps ao longo do ciclo
   de vida do software. Não se exige vínculo direto com o setor público.
-  \item \textbf{Eixo 2 -- Observabilidade (Seção 2.2):} o estudo trata de
+  \item \textbf{Eixo 2 -- Observabilidade (Seção~\secaoArtigo{sec:observabilidade}{2.2}):} o estudo trata de
   observabilidade e de sinais de telemetria (métricas, logs ou rastreamentos
   distribuídos) em aplicações ou infraestrutura. Não se exige vínculo direto com o
   setor público.
-  \item \textbf{Eixo 3 -- Administração Pública (Seção 2.3):} o estudo investiga
+  \item \textbf{Eixo 3 -- Administração Pública (Seção~\secaoArtigo{sec:setor-publico}{2.3}):} o estudo investiga
   DevOps, implantação contínua, observabilidade ou barreiras à transformação digital
   em organizações públicas. Este é o único eixo que exige vínculo explícito com o
   setor público.
@@ -95,8 +100,9 @@ CE4 & Fora do período, idioma ou tipo de documento previstos em CI1 e CI2. \\
 
 \subsection{Processo de seleção}\label{sec:processo-selecao}
 
-O processo de seleção aplicou os critérios CI1--CI4 e CE1--CE4 às publicações
-avaliadas. As decisões registradas dividem-se em três categorias: \emph{aprovada},
+Os critérios CI1--CI4 e CE1--CE4 organizam o relato das decisões de seleção.
+Os registros disponíveis não permitem verificar em que momento cada critério
+foi definido. As decisões registradas dividem-se em três categorias: \emph{aprovada},
 \emph{excluída com código de exclusão} e \emph{texto integral não recuperado}. Esta
 última categoria não constitui exclusão por demérito científico: indica apenas que o
 texto completo não pôde ser avaliado quanto ao conteúdo e, por esse motivo, a obra
@@ -141,8 +147,14 @@ Tabela~\ref{tab:matriz}). Três publicações foram excluídas: duas pelo crité
 autônomo e filtragem de alertas, e \cite{borges2024}, por concentrar-se em
 experimentos arquiteturais com injeção de falhas --- e uma pelo critério CE3 ---
 \cite{gall2022}, em razão de duplicidade no tratamento dos fundamentos conceituais
-de DevOps já abordados em outro estudo aprovado. Outras duas publicações permaneceram
+de DevOps. O registro de exclusão não identifica a obra usada na comparação,
+o que impede confirmar a redundância pelo CE3. Outras duas publicações permaneceram
 na categoria de texto integral não recuperado \cite{gomes2025,kumar2025}.
+
+\ifdefined\artigoCompleto
+As Tabelas~\ref{tab:aprovados}, \ref{tab:reprovados} e~\ref{tab:nao-recuperados}
+da Seção~\ref{sec:avaliacao} discriminam as três categorias.
+\fi
 
 \subsection{Fontes complementares e contexto normativo}\label{sec:fontes-complementares}
 
@@ -164,11 +176,17 @@ e o Decreto n.º 12.069/2024 (Estratégia Nacional de Governo Digital 2024--2027
 
 \subsection{Extração de dados e estratégia de síntese}\label{sec:extracao}
 
-Para cada um dos nove estudos aprovados, a extração registra o desenho metodológico
-declarado, o contexto e a prática estudada, os achados relatados, a fonte efetivamente
-lida nesta etapa e a força da inferência permitida pelo texto. A
-Tabela~\ref{tab:matriz} sintetiza a classificação dos estudos incluídos por eixo
-temático e fonte da classificação.
+A unidade de extração é a publicação. A Tabela~\ref{tab:matriz} identifica o
+desenho e a passagem que permite conferir a classificação de cada estudo.
+Essa indicação não mede a extensão da leitura realizada pelos revisores.
+A síntese relaciona cada achado ao contexto, à prática e ao objetivo que ele
+ajuda a responder. As informações sobre o setor público recebem interpretação
+direta apenas quando o próprio estudo trata desse contexto. A aplicação de
+mecanismos técnicos a outro ambiente é apresentada como inferência.
+\ifdefined\artigoCompleto
+A Tabela~\ref{tab:evidencias} registra a passagem de apoio e o alcance de
+cada contribuição. A Seção~\ref{sec:discussao} desenvolve a comparação.
+\fi
 
 \begin{table}[htbp]
 \centering
@@ -180,44 +198,43 @@ temático e fonte da classificação.
 \midrule
 \cite{azad2023} & Revisão sistemática de literatura & 1 & Título \\
 \addlinespace
-\cite{amaro2025} & Mapeamento sistemático & 1 & Título \\
+\cite{amaro2025} & Revisão sistemática de literatura & 1 & Título e método \\
 \addlinespace
 \cite{amaro2026} & Estudo de caso & 1 & Título \\
 \addlinespace
 \cite{giamattei2024} & Revisão sistemática de literatura cinzenta & 2 & Título \\
 \addlinespace
-\cite{kosinska2023} & Mapeamento sistemático & 2 & Título \\
+\cite{kosinska2023} & Mapeamento sistemático & 2 & Resumo \\
 \addlinespace
 \cite{alongi2022} & Relato de experiência & 2 & Título \\
 \addlinespace
-\cite{figueredo2026} & Revisão sistemática & 3 & Texto (Seção 2.3) \\
+\cite{figueredo2026} & Revisão sistemática & 3 & Resumo do estudo \\
 \addlinespace
-\cite{plant2025} & \emph{Action Design Research}, estudo longitudinal de 13 meses & 3 & Texto (Seção 2.3) \\
+\cite{plant2025} & \emph{Action Design Research}, estudo longitudinal de 13 meses & 3 & Método e plano de transição \\
 \addlinespace
-\cite{linjama2026} & Estudo de caso qualitativo & 3 & Texto (Seção 2.3) \\
+\cite{linjama2026} & Estudo de caso qualitativo & 3 & Método e limites de validade \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
-Cinco dos nove estudos incluídos são revisões secundárias (revisões sistemáticas e
-mapeamentos sistemáticos), enquanto quatro são estudos primários. Entre os estudos
-primários, dois investigam diretamente contextos do setor público \cite{plant2025,linjama2026}.
-A síntese narrativa pondera explicitamente essa assimetria ao apresentar os achados,
-organizando a análise segundo os cinco objetivos específicos do estudo: fundamentos
-de DevOps e observabilidade; desafios técnicos, organizacionais e institucionais no
-setor público; contribuições potenciais de métricas, logs e rastreamentos distribuídos;
-implicações de governança, segurança e proteção de dados no contexto normativo
-brasileiro; e sistematização das evidências, limitações e lacunas identificadas.
+O conjunto inclui cinco estudos secundários e quatro primários. Dois primários
+investigam diretamente o setor público \cite{plant2025,linjama2026}. A síntese
+compara os trabalhos por objetivo, sem somar os participantes ou as publicações
+das revisões. A eventual sobreposição das fontes primárias permanece
+indeterminada. Assim, a recorrência de uma afirmação em vários textos não
+equivale a múltiplas confirmações independentes.
 
 \subsection{Avaliação de qualidade e risco de viés}\label{sec:qualidade}
 
-Não foi aplicado instrumento formal de avaliação de qualidade metodológica ou de
-risco de viés aos nove estudos incluídos nesta versão. Prevê-se a aplicação do
-instrumento AMSTAR 2 às cinco revisões secundárias e de instrumento específico
-adequado aos quatro estudos primários. Como essa avaliação depende da leitura
-integral padronizada de todas as obras selecionadas, a etapa permanece pendente;
-até sua conclusão, as afirmações produzidas na síntese mantêm-se condicionadas ao
-nível de leitura registrado na Tabela~\ref{tab:matriz}.
+Não houve avaliação formal do risco de viés dos estudos nem da certeza do
+conjunto das evidências.
+Para delimitar o alcance das conclusões, a análise distingue a origem dos
+dados, o contexto e o tipo de resultado. Nos estudos de caso, considera
+se a prática foi implementada ou apenas recomendada. Nas revisões, considera
+o universo de fontes, inclusive a distinção entre literatura científica e
+literatura cinzenta. Esse exame orienta a interpretação e não produz uma
+pontuação de qualidade. A diversidade de desenhos exige justificar a adequação
+de qualquer instrumento antes de aplicá-lo ao conjunto.
 
 \subsection{Limitações do método}\label{sec:limitacoes-metodo}
 
@@ -230,7 +247,9 @@ Reconhecem-se as seguintes limitações metodológicas nesta versão do trabalho
   \item O número de revisores envolvidos em cada etapa, o grau de independência entre
   eles e a regra formal de resolução de divergências não estão documentados nesta
   versão.
-  \item Não há protocolo pré-registrado anteriormente à condução da seleção.
+  \item Não houve pré-registro de protocolo.
+  \item A documentação não permite reconstruir a extensão da leitura por
+  revisor, nem verificar uma extração independente em duplicata.
   \item A exclusão de Gall e Pigni~\citeano{gall2022} pelo critério CE3 ainda requer a
   indicação nominal do estudo aprovado com o qual se verificou sobreposição.
   \item Os estudos de Gomes, Rego e Trinta~\citeano{gomes2025} e de Kumar et al.

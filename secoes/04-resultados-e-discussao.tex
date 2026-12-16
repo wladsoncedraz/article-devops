@@ -1,9 +1,3 @@
-% =====================================================================
-%  4. Resultados e discussão — EM ANDAMENTO
-%  PRISMA 2020: seleção (itens 16a e 16b) e caracterização (item 17, parcial).
-%  PENDENTE: consolidar os quantitativos por etapa e o fluxograma completo.
-%  PENDENTE: desenvolver a discussão dos desafios, benefícios e perspectivas.
-% =====================================================================
 \section{Resultados e discussão}\label{sec:resultados}
 
 \subsection{Seleção dos estudos}\label{sec:avaliacao}
@@ -16,8 +10,9 @@ de Gomes et al.~\citeano{gomes2025}, descrito na
 Seção~\ref{sec:fontes-complementares}, mantém a condição de texto integral
 não recuperado desse estudo e não altera o total de estudos aprovados.
 
-Os quantitativos das etapas de identificação e triagem e o fluxograma
-completo da seleção ainda dependem da consolidação dos registros de busca.
+A Figura~\ref{fig:prisma} apresenta o percurso das 14 publicações documentadas.
+A ausência das contagens de identificação e triagem impede calcular a proporção
+de inclusão em relação ao total das buscas.
 
 {\footnotesize
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{4.2cm}
@@ -90,6 +85,8 @@ completo da seleção ainda dependem da consolidação dos registros de busca.
 \end{longtable}
 }
 
+% Mantém a distância natural entre a continuação da tabela e a próxima.
+\ifdefined\artigoCompleto\raggedbottom\fi
 \begin{table}[H]
 \centering
 \caption{Estudos excluídos}\label{tab:reprovados}
@@ -101,20 +98,19 @@ completo da seleção ainda dependem da consolidação dos registros de busca.
 \midrule
 \cite{gall2022}\newline \emph{Taking DevOps mainstream}
   & Excluído
-  & Duplicidade de tratamento direto dos fundamentos conceituais de DevOps já
-    escolhidos em outro artigo. \\
+  & CE3. Sobreposição conceitual registrada sem identificação do estudo comparado. A decisão não pôde ser verificada. \\
 \addlinespace
 \cite{hrusto2021}\newline \emph{Closing the feedback loop in DevOps through
   autonomous monitors in operations}
   & Excluído
-  & Investiga uma solução específica de monitoramento autônomo e filtragem de
+  & CE2. Investiga uma solução específica de monitoramento autônomo e filtragem de
     alertas, em vez de uma análise abrangente da adoção de
     observabilidade. \\
 \addlinespace
 \cite{borges2024}\newline \emph{Informed and assessable observability design
   decisions in cloud-native microservice applications}
   & Excluído
-  & Concentra-se em experimentos e decisões técnicas de observabilidade com
+  & CE2. Concentra-se em experimentos e decisões técnicas de observabilidade com
     injeção de falhas, um recorte arquitetural especializado. \\
 \bottomrule
 \end{tabularx}
@@ -145,3 +141,181 @@ completo da seleção ainda dependem da consolidação dos registros de busca.
 \end{table}
 
 \FloatBarrier
+
+A aplicação do CE2 exige distinguir o alcance de uma proposta do grau de
+detalhe de sua implementação. A contribuição de Alongi et al.~\citeano{alongi2022}
+inclui princípios de desenho arquitetural que podem orientar a instrumentação
+em outros sistemas. Hrusto et al.~\citeano{hrusto2021} tratam de um mecanismo
+de filtragem de alertas e Borges et al.~\citeano{borges2024} comparam decisões
+de instrumentação em experimentos. Ambas as abordagens têm relação com o
+diagnóstico operacional. Sua exclusão restringe a análise de mecanismos
+específicos de resposta a falhas. Essa comparação retrospectiva esclarece o
+alcance da seleção, sem demonstrar que os avaliadores aplicaram um mesmo
+limiar de abrangência em todos os casos. A justificativa incompleta do CE3
+também impede descartar a perda de uma contribuição conceitual distinta.
+
+\ifdefined\artigoCompleto\flushbottom\fi
+\subsection{Evidências por estudo}\label{sec:matriz-evidencias}
+
+A Tabela~\ref{tab:evidencias} identifica as passagens que sustentam a
+síntese. Os números na primeira coluna remetem aos objetivos específicos
+(OE) na ordem da Seção~\ref{sec:objetivos-especificos}. O quinto objetivo
+abrange o conjunto da matriz. Uma indicação de fonte localiza o apoio
+documental a uma afirmação e não certifica leitura integral por todos os
+autores.
+
+{\footnotesize
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{3.6cm}
+  >{\raggedright\arraybackslash}p{5.25cm}
+  >{\raggedright\arraybackslash}p{\dimexpr\linewidth-8.85cm-4\tabcolsep\relax}@{}}
+\caption{Matriz de evidências e limites de interpretação por estudo.}\label{tab:evidencias}\\
+\toprule
+\textbf{Estudo e objetivos} & \textbf{Achado e localização na fonte} & \textbf{Alcance da evidência} \\
+\midrule
+\endfirsthead
+\caption[]{Matriz de evidências e limites de interpretação (continuação).}\\
+\toprule
+\textbf{Estudo e objetivos} & \textbf{Achado e localização na fonte} & \textbf{Alcance da evidência} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\cite{azad2023}\newline OE 1 e 2 &
+O resumo agrupa fatores de sucesso em dimensões técnicas, organizacionais e
+socioculturais. &
+Fundamento geral. A classificação orienta a análise das equipes, sem medir
+o efeito de ferramentas em órgãos públicos. \\
+\addlinespace
+\cite{amaro2025}\newline OE 1 &
+A revisão relaciona capacidades DevOps aos processos do ciclo de vida do
+software (resumo e método). &
+Fundamento geral. Localiza a medição no ciclo de trabalho, sem estimar
+seu efeito no tempo de diagnóstico. \\
+\addlinespace
+\cite{amaro2026}\newline OE 1 e 2 &
+O caso associa a transformação a uma esteira padronizada, a um catálogo de
+serviços e a uma plataforma comum (resumo). &
+Caso organizacional. A adoção conjunta impede atribuir os resultados a uma
+única capacidade. \\
+\addlinespace
+\cite{giamattei2024}\newline OE 1 e 3 &
+A Seção 7.2 e a Tabela 15 classificam padrões de monitoramento, incluindo
+métricas, agregação de logs e rastreamento. &
+Revisão de literatura cinzenta. Descreve funcionalidades disponíveis, sem
+comparar seu impacto em serviços públicos. \\
+\addlinespace
+\cite{kosinska2023}\newline OE 1 e 3 &
+O resumo caracteriza o mapeamento de abordagens de observabilidade em
+aplicações nativas em nuvem. &
+Fundamento técnico. A transferência a ambientes legados depende das
+condições de instrumentação. \\
+\addlinespace
+\cite{alongi2022}\newline OE 1 e 3 &
+O relato associa o registro de eventos a princípios de desenho para
+observabilidade (resumo). &
+Experiência arquitetural. A utilidade depende da arquitetura e dos eventos
+que o sistema registra. \\
+\addlinespace
+\cite{figueredo2026}\newline OE 2 e 4 &
+A Tabela 5 reúne barreiras institucionais, tecnológicas, humanas e de
+segurança nos serviços digitais. &
+Evidência secundária sobre o setor público. As menções descrevem a
+digitalização em geral. \\
+\addlinespace
+\cite{plant2025}\newline OE 2, 3 e 4 &
+O plano de transição registra o adiamento do compartilhamento de logs
+e do monitoramento automatizado (Tabela 4.5). &
+Caso público. A melhora percebida pela equipe não permite medir o efeito
+das ações adiadas. \\
+\addlinespace
+\cite{linjama2026}\newline OE 2 e 3 &
+Os fatores F3 e F6 descrevem a cultura DevOps prévia e a ausência de
+legados. A discussão recomenda incorporar alertas à rotina da equipe. &
+Caso público de implantação contínua. A recomendação sobre alertas tem
+alcance distinto dos resultados observados no projeto. \\
+\end{longtable}
+}
+
+\subsection{Discussão por objetivo}\label{sec:discussao}
+
+\subsubsection{Fundamentos da colaboração e da observabilidade}\label{sec:oe1}
+
+A integração entre desenvolvimento e operações depende tanto do acesso a
+informações quanto da divisão de responsabilidades
+\cite{azad2023,amaro2025,amaro2026}. A literatura técnica descreve como
+produzir e organizar esses dados \cite{kosinska2023,giamattei2024,alongi2022}.
+Ao aproximar os dois conjuntos de estudos, identificam-se duas decisões
+distintas. A primeira é escolher o que o sistema registra. A segunda é
+estabelecer quem interpreta o registro e como a equipe devolve a análise
+ao processo de desenvolvimento. A oportunidade de colaboração surge quando
+a mesma evidência orienta essas duas decisões.
+
+\subsubsection{Desafios no setor público}\label{sec:oe2}
+
+A revisão de Figueredo Jr. e Silva~\citeano{figueredo2026} situa as
+dificuldades institucionais e técnicas em um conjunto amplo de serviços.
+O caso neerlandês mostra uma expressão concreta dessas dificuldades.
+A definição de responsabilidades pelo monitoramento e o compartilhamento de
+eventos dependiam de acordos entre equipes \cite{plant2025}. No caso
+finlandês, a experiência prévia com práticas contínuas e a ausência de legados
+foram apontadas como facilitadores da implantação contínua \cite{linjama2026}. O contraste indica que a maturidade
+organizacional e as dependências entre sistemas precisam ser consideradas
+antes de transferir uma prática entre órgãos.
+
+\subsubsection{Diagnóstico de incidentes e retorno às equipes}\label{sec:oe3}
+
+Em uma investigação de lentidão, por exemplo, uma métrica de latência pode
+indicar o intervalo afetado. Um rastreamento pode localizar o trecho da
+requisição que concentrou a espera. Os registros de eventos podem então
+ajudar a examinar o que ocorreu naquele serviço. Essa sequência ilustra
+uma possibilidade técnica derivada dos padrões de telemetria
+\cite{giamattei2024,kosinska2023}. Sua utilidade depende da correlação entre
+registros e de uma equipe que possa agir sobre o diagnóstico.
+
+O contraste entre os casos públicos delimita essa inferência. Linjama e
+Granlund~\citeano{linjama2026} recomendam integrar o acompanhamento dos
+alertas ao trabalho dos desenvolvedores. Plant et al.~\citeano{plant2025}
+registram o adiamento de ações necessárias a esse acompanhamento. Nenhum
+desses resultados permite quantificar a redução do tempo de diagnóstico
+atribuível à correlação dos três sinais em um órgão brasileiro.
+
+\subsubsection{Governança, segurança e proteção de dados}\label{sec:oe4}
+
+As barreiras de segurança identificadas por Figueredo Jr. e
+Silva~\citeano{figueredo2026} e o adiamento do compartilhamento de registros
+no caso de Plant et al.~\citeano{plant2025} ajudam a delimitar o problema de
+governança. Para interpretar um alerta em conjunto, as equipes precisam
+acordar quais registros podem consultar e com que finalidade. Os estudos
+descrevem o contexto organizacional. No Brasil, a análise dessas decisões
+também exige considerar a legislação aplicável.
+
+O acompanhamento do desempenho de um serviço público e a investigação
+técnica de uma requisição atendem a finalidades distintas
+\cite{brasil2021,brasil2024}. Um painel pode apresentar tempos agregados
+de atendimento. Já um registro detalhado pode permitir identificar uma
+pessoa. Nesse segundo caso, a finalidade da análise e a necessidade dos
+campos coletados orientam decisões sobre acesso e retenção
+\cite{brasil2018}. Em termos de engenharia, uma equipe pode correlacionar
+eventos por identificadores de requisição e restringir o acesso aos dados
+que permitem associá-los a pessoas. A possibilidade de reidentificação
+precisa ser avaliada em cada sistema. Trata-se de uma implicação para o
+projeto da telemetria, sem avaliação empírica da eficácia desse controle
+nos casos examinados.
+
+\subsubsection{Força das evidências e lacunas}\label{sec:oe5}
+
+Os estudos técnicos descrevem meios de tornar o comportamento de um
+sistema acessível à investigação. Os casos públicos ajudam a explicar em
+que condições a equipe consegue usar essa informação. A contribuição da
+comparação é localizar uma possível interrupção entre a coleta do sinal e
+a decisão operacional. Mesmo quando a instrumentação é tecnicamente viável,
+a falta de acordos sobre acesso, responsabilidade e resposta pode limitar
+seu uso. Essa interpretação é uma síntese teórica.
+
+A colaboração prévia, a automação das entregas e a configuração do ambiente
+são explicações alternativas para os ganhos percebidos nos casos.
+A composição da amostra, as exclusões discutidas na
+Seção~\ref{sec:avaliacao} e as limitações da Seção~\ref{sec:limitacoes-metodo}
+restringem o alcance do resultado. Entre os nove estudos, permanece sem
+resposta a magnitude do efeito da observabilidade sobre incidentes em
+serviços públicos brasileiros.

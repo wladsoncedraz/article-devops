@@ -5,10 +5,9 @@ diagnóstico. Nesse contexto, Kosińska et al.~\citeano{kosinska2023} discutem a
 dos dados de telemetria gerados durante a execução das aplicações para a análise de
 ambientes \emph{cloud-native}.
 
-Fundamentada na Teoria de Controle clássica, a observabilidade é caracterizada pela
-capacidade de um sistema permitir a identificação de seu estado interno a partir da
-análise de suas saídas em um intervalo de tempo finito. Na engenharia de software, Alongi et al.~\citeano{alongi2022} discutem a observabilidade
-como uma propriedade arquitetural relacionada à compreensão do comportamento do sistema.
+Na engenharia de software, Alongi et al.~\citeano{alongi2022} discutem a observabilidade
+como uma propriedade arquitetural que permite investigar o comportamento interno
+de um sistema a partir de sinais acessíveis durante sua execução.
 Enquanto o monitoramento acompanha indicadores e condições previamente definidos,
 a observabilidade favorece a investigação de comportamentos não antecipados a partir
 dos dados disponíveis. Giamattei et al.~\citeano{giamattei2024} destacam que as
@@ -49,9 +48,10 @@ arquiteturas distribuídas.
 
 Giamattei et al.~\citeano{giamattei2024} e Kosińska et al.~\citeano{kosinska2023}
 discutem ferramentas de coleta e análise de telemetria, como Prometheus, Jaeger, Fluentd
-e Grafana. O OpenTelemetry oferece mecanismos abertos de instrumentação e integração
-de telemetria que podem favorecer a interoperabilidade entre soluções e reduzir a
-dependência de um único fornecedor (\emph{vendor lock-in}). Alongi et
+e Grafana. O OpenTelemetry oferece interfaces de instrumentação
+que permitem integrar diferentes ferramentas de telemetria\footnote{Documentação técnica
+do projeto: \url{https://opentelemetry.io/docs/what-is-opentelemetry/}.}.
+Alongi et
 al.~\citeano{alongi2022} discutem como abordagens como \emph{Event Sourcing} podem
 ampliar a capacidade de auditoria e facilitar a investigação de incidentes. Entretanto, essa implementação exige considerar aspectos
 como o esforço necessário para instrumentar as aplicações, o volume de dados armazenados e

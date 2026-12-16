@@ -1,7 +1,7 @@
 % !TEX program = pdflatex
 % =====================================================================
 %  Observabilidade aplicada à cultura DevOps na Administração Pública:
-%  desafios, benefícios e perspectivas
+%  desafios, contribuições potenciais e limitações
 %
 %  Documento principal (modelo SBC). Compile este arquivo.
 %  No Overleaf: Main document = main.tex | Compiler = pdfLaTeX
@@ -13,20 +13,18 @@
 \input{config/comandos}
 \input{config/metadados}   % título e autores
 
+\newcommand{\artigoCompleto}{}
 \begin{document}
 
 \maketitle
 
-\input{secoes/00-resumo}                  % a fazer
-\input{secoes/01-introducao}              % a fazer
-\input{secoes/02-revisao-bibliografica}   % EM ANDAMENTO
-\input{secoes/03-metodologia}             % EM ANDAMENTO
-\input{secoes/04-resultados-e-discussao}  % EM ANDAMENTO
-\input{secoes/05-consideracoes-finais}    % a fazer
+\input{secoes/00-resumo}
+\input{secoes/01-introducao}
+\input{secoes/02-revisao-bibliografica}
+\input{secoes/03-metodologia}
+\input{secoes/04-resultados-e-discussao}
+\input{secoes/05-consideracoes-finais}
 
-% Enquanto o texto ainda não cita as fontes, \nocite{*} lista todas as
-% referências do .bib. Quando o texto estiver citando, pode remover.
-\nocite{*}
 \bibliographystyle{sbc}
 \bibliography{referencias/referencias}
 

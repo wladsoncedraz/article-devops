@@ -30,12 +30,12 @@ Brasileira de Computação), no Projeto Integrador da Pós-graduação em DevOps
 
 | Seção | Situação |
 |---|---|
-| Resumo | a fazer |
-| 1. Introdução | a fazer |
-| 2. Revisão bibliográfica | **em andamento**: 2.1 cultura DevOps, 2.2 observabilidade e 2.3 setor público escritas |
-| 3. Metodologia | **em andamento**: critérios, registro da seleção e fontes complementares; detalhes da busca e triagem pendentes |
-| 4. Resultados e discussão | **em andamento**: nove aprovados, três excluídos e dois textos não recuperados; fluxo completo e discussão pendentes |
-| 5. Considerações finais | a fazer |
+| Resumo | Síntese narrativa dos nove estudos e limites da análise |
+| 1. Introdução | Problema, objetivos e contribuição |
+| 2. Revisão bibliográfica | Cultura DevOps, observabilidade e setor público |
+| 3. Metodologia | Busca e triagem iniciais parcialmente documentadas. Avaliação formal de viés ausente |
+| 4. Resultados e discussão | Seleção, matriz de evidências e discussão por objetivo |
+| 5. Considerações finais | Síntese, limitações e pesquisa futura |
 
 ## Organização da revisão e da seleção
 
@@ -76,8 +76,7 @@ conferida antes da submissão.
 A entrega isolada utiliza atividade-02.tex, em LaTeX/SBC, com o problema,
 o objetivo geral e cinco objetivos específicos. O conteúdo canônico está
 em secoes/01-problema-objetivos.tex, também incluído em
-secoes/01-introducao.tex; a contextualização completa da introdução
-do artigo permanece em desenvolvimento.
+secoes/01-introducao.tex, que contextualiza a investigação.
 
 - **Overleaf:** selecione atividade-02.tex em *Main document* e pdfLaTeX.
 - **Localmente:** latexmk -pdf atividade-02.tex.
@@ -93,3 +92,10 @@ a mesma fonte do artigo completo, `secoes/03-metodologia.tex`. Para compilar,
 selecione `atividade-03.tex` no Overleaf com pdfLaTeX ou execute
 `latexmk -pdf atividade-03.tex` na raiz do projeto. O fluxograma integra a
 metodologia. A lista de checagem PRISMA permanece no apêndice do artigo.
+
+## Atividade Avaliativa 4 — introdução
+
+Compile `atividade-04.tex` com pdfLaTeX no Overleaf ou execute
+`latexmk -pdf atividade-04.tex` na raiz. O texto compartilha a introdução e os
+objetivos do artigo. As remissões às seções posteriores aparecem apenas no
+artigo completo.

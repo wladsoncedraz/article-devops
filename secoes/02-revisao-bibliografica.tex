@@ -34,6 +34,8 @@ digitais.
 % Explicar o conceito de observabilidade, a utilização de métricas,
 % logs e traces e sua relação com práticas DevOps.
 % ---------------------------------------------------------------------
+% Evita que a justificação vertical expanda os espaços do subtítulo.
+\ifdefined\artigoCompleto\raggedbottom\fi
 \subsection{Observabilidade em Aplicações e Infraestrutura}\label{sec:observabilidade}
 
 % Evita uma linha final de parágrafo isolada na página seguinte.
@@ -42,6 +44,7 @@ digitais.
 \input{secoes/02-4-observabilidade}
 \par
 \endgroup
+\ifdefined\artigoCompleto\flushbottom\fi
 
 % ---------------------------------------------------------------------
 % Relacionar os conceitos anteriores com desafios do setor público,
