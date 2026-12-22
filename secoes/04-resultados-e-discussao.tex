@@ -98,7 +98,7 @@ de inclusão em relação ao total das buscas.
 \midrule
 \cite{gall2022}\newline \emph{Taking DevOps mainstream}
   & Excluído
-  & CE3. Sobreposição conceitual registrada sem identificação do estudo comparado. A decisão não pôde ser verificada. \\
+  & CE3. O registro aponta sobreposição nos fundamentos de DevOps, mas não identifica o estudo comparado. A decisão não pôde ser verificada. \\
 \addlinespace
 \cite{hrusto2021}\newline \emph{Closing the feedback loop in DevOps through
   autonomous monitors in operations}
@@ -160,9 +160,9 @@ também impede descartar a perda de uma contribuição conceitual distinta.
 A Tabela~\ref{tab:evidencias} identifica as passagens que sustentam a
 síntese. Os números na primeira coluna remetem aos objetivos específicos
 (OE) na ordem da Seção~\ref{sec:objetivos-especificos}. O quinto objetivo
-abrange o conjunto da matriz. Uma indicação de fonte localiza o apoio
-documental a uma afirmação e não certifica leitura integral por todos os
-autores.
+abrange o conjunto da matriz. As seções, figuras e tabelas da coluna central pertencem às obras
+citadas em cada linha. Os localizadores não certificam leitura integral
+por todos os autores.
 
 {\footnotesize
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{3.6cm}
@@ -181,21 +181,18 @@ autores.
 \bottomrule
 \endfoot
 \cite{azad2023}\newline OE 1 e 2 &
-O resumo agrupa fatores de sucesso em dimensões técnicas, organizacionais e
-socioculturais. &
+A Figura 5 e as Seções 4.5 e 5.1 agrupam dez fatores de sucesso em três dimensões a partir de 38 estudos. &
 Fundamento geral. A classificação orienta a análise das equipes, sem medir
 o efeito de ferramentas em órgãos públicos. \\
 \addlinespace
 \cite{amaro2025}\newline OE 1 &
-A revisão relaciona capacidades DevOps aos processos do ciclo de vida do
-software (resumo e método). &
+A Seção 4.1.2 (LCP04) vincula monitoramento proativo e observabilidade à medição na gestão da infraestrutura. &
 Fundamento geral. Localiza a medição no ciclo de trabalho, sem estimar
 seu efeito no tempo de diagnóstico. \\
 \addlinespace
 \cite{amaro2026}\newline OE 1 e 2 &
-O caso associa a transformação a uma esteira padronizada, a um catálogo de
-serviços e a uma plataforma comum (resumo). &
-Caso organizacional. A adoção conjunta impede atribuir os resultados a uma
+A Figura 5 (Seção 4.3) mostra queda superior a 88\% no número de repositórios sem responsável identificado entre 2021 e 2023. &
+Caso organizacional. A adoção conjunta impede atribuir a queda a uma
 única capacidade. \\
 \addlinespace
 \cite{giamattei2024}\newline OE 1 e 3 &
@@ -205,14 +202,12 @@ Revisão de literatura cinzenta. Descreve funcionalidades disponíveis, sem
 comparar seu impacto em serviços públicos. \\
 \addlinespace
 \cite{kosinska2023}\newline OE 1 e 3 &
-O resumo caracteriza o mapeamento de abordagens de observabilidade em
-aplicações nativas em nuvem. &
+Na resposta à RQ3 (Seção V), o mapeamento distingue ferramentas de monitoramento, registro, rastreamento e visualização. &
 Fundamento técnico. A transferência a ambientes legados depende das
 condições de instrumentação. \\
 \addlinespace
 \cite{alongi2022}\newline OE 1 e 3 &
-O relato associa o registro de eventos a princípios de desenho para
-observabilidade (resumo). &
+A Tabela 6 compara o tamanho do código. A Seção 6.2.1 discute como o histórico de eventos pode apoiar auditorias e análise de falhas. &
 Experiência arquitetural. A utilidade depende da arquitetura e dos eventos
 que o sistema registra. \\
 \addlinespace
@@ -240,9 +235,11 @@ alcance distinto dos resultados observados no projeto. \\
 
 \subsubsection{Fundamentos da colaboração e da observabilidade}\label{sec:oe1}
 
-A integração entre desenvolvimento e operações depende tanto do acesso a
-informações quanto da divisão de responsabilidades
-\cite{azad2023,amaro2025,amaro2026}. A literatura técnica descreve como
+A distinção entre medição e responsabilidade aparece em dois trabalhos
+complementares. A revisão de Amaro et al.~\citeano{amaro2025} situa a medição
+na gestão da infraestrutura. No caso de Amaro et al.~\citeano{amaro2026}, o
+catálogo identifica quem responde por cada serviço. Um alerta pode, portanto,
+indicar o componente afetado sem esclarecer a quem encaminhar o incidente. A literatura técnica descreve como
 produzir e organizar esses dados \cite{kosinska2023,giamattei2024,alongi2022}.
 Ao aproximar os dois conjuntos de estudos, identificam-se duas decisões
 distintas. A primeira é escolher o que o sistema registra. A segunda é
@@ -258,9 +255,8 @@ O caso neerlandês mostra uma expressão concreta dessas dificuldades.
 A definição de responsabilidades pelo monitoramento e o compartilhamento de
 eventos dependiam de acordos entre equipes \cite{plant2025}. No caso
 finlandês, a experiência prévia com práticas contínuas e a ausência de legados
-foram apontadas como facilitadores da implantação contínua \cite{linjama2026}. O contraste indica que a maturidade
-organizacional e as dependências entre sistemas precisam ser consideradas
-antes de transferir uma prática entre órgãos.
+foram apontadas como facilitadores da implantação contínua \cite{linjama2026}. Os casos sugerem que a experiência da equipe e as dependências entre
+sistemas podem influenciar a adoção de práticas semelhantes em outros órgãos.
 
 \subsubsection{Diagnóstico de incidentes e retorno às equipes}\label{sec:oe3}
 

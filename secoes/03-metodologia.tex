@@ -110,8 +110,7 @@ não integra o conjunto aprovado.
 
 O fluxo das decisões documentadas está representado na Figura~\ref{fig:prisma}. Os
 quantitativos das etapas iniciais de identificação nas bases de dados e de triagem
-por título e resumo ainda não estão consolidados nesta versão, razão pela qual
-constam como pendentes no fluxograma.
+por título e resumo não puderam ser determinados a partir dos registros disponíveis.
 
 \begin{figure}[htbp]
 \centering
@@ -122,8 +121,8 @@ constam como pendentes no fluxograma.
   pend/.style={box, dashed},
   arr/.style={-{Stealth[length=2.2mm]}, thick}
 ]
-\node[pend] (id) {Registros identificados nas buscas\\\emph{[não consolidado nesta versão]}};
-\node[pend, below=of id] (tri) {Registros triados por título e resumo\\\emph{[não consolidado nesta versão]}};
+\node[pend] (id) {Registros identificados nas buscas\\\emph{[total não documentado]}};
+\node[pend, below=of id] (tri) {Registros triados por título e resumo\\\emph{[total não documentado]}};
 \node[box, below=of tri] (doc) {Publicações documentadas (14)};
 \node[box, right=of doc] (nr) {Texto integral não recuperado (2)};
 \node[box, below=of doc] (el) {Decisões de elegibilidade (12)};
@@ -137,7 +136,7 @@ constam como pendentes no fluxograma.
 \draw[arr] (el) -- (ok);
 \end{tikzpicture}
 \caption{Fluxo das decisões de seleção. Caixas com linhas tracejadas indicam etapas
-cujos quantitativos ainda não estão consolidados nesta versão.}\label{fig:prisma}
+sem contagens documentadas.}\label{fig:prisma}
 \end{figure}
 
 Das 14 publicações documentadas, nove compõem o corpus
@@ -179,7 +178,8 @@ e o Decreto n.º 12.069/2024 (Estratégia Nacional de Governo Digital 2024--2027
 
 A unidade de extração é a publicação. A Tabela~\ref{tab:matriz} identifica o
 desenho e a passagem que permite conferir a classificação de cada estudo.
-Essa indicação não mede a extensão da leitura realizada pelos revisores.
+Os localizadores indicam onde conferir o desenho de cada estudo e não
+registram quanto cada revisor leu durante a seleção original.
 A síntese relaciona cada achado ao contexto, à prática e ao objetivo que ele
 ajuda a responder. As informações sobre o setor público recebem interpretação
 direta apenas quando o próprio estudo trata desse contexto. A aplicação de
@@ -197,17 +197,17 @@ cada contribuição. A Seção~\ref{sec:discussao} desenvolve a comparação.
 \toprule
 \textbf{Estudo} & \textbf{Desenho declarado} & \textbf{Eixo} & \textbf{Fonte da classificação} \\
 \midrule
-\cite{azad2023} & Revisão sistemática de literatura & 1 & Título \\
+\cite{azad2023} & Revisão sistemática de literatura & 1 & Seção 3.2 \\
 \addlinespace
-\cite{amaro2025} & Revisão sistemática de literatura & 1 & Título e método \\
+\cite{amaro2025} & Revisão sistemática de literatura & 1 & Seção 3 \\
 \addlinespace
-\cite{amaro2026} & Estudo de caso & 1 & Título \\
+\cite{amaro2026} & Estudo de caso & 1 & Seções 3.1 a 3.3 \\
 \addlinespace
 \cite{giamattei2024} & Revisão sistemática de literatura cinzenta & 2 & Título \\
 \addlinespace
-\cite{kosinska2023} & Mapeamento sistemático & 2 & Resumo \\
+\cite{kosinska2023} & Mapeamento sistemático & 2 & Seção III.C, seleção dos estudos \\
 \addlinespace
-\cite{alongi2022} & Relato de experiência & 2 & Título \\
+\cite{alongi2022} & Relato de experiência & 2 & Seção 6, avaliação das aplicações \\
 \addlinespace
 \cite{figueredo2026} & Revisão sistemática & 3 & Resumo do estudo \\
 \addlinespace
@@ -239,27 +239,22 @@ de qualquer instrumento antes de aplicá-lo ao conjunto.
 
 \subsection{Limitações do método}\label{sec:limitacoes-metodo}
 
-Reconhecem-se as seguintes limitações metodológicas nesta versão do trabalho:
+A interpretação dos resultados requer considerar as seguintes limitações:
 
 \begin{itemize}
-  \item As bases de dados consultadas, as estratégias de busca, as datas de execução
-  das buscas e o número de registros identificados e triados por base ainda não estão
-  documentados nesta versão.
-  \item O número de revisores envolvidos em cada etapa, o grau de independência entre
-  eles e a regra formal de resolução de divergências não estão documentados nesta
-  versão.
+  \item Os registros disponíveis para as 14 publicações não permitem reconstruir
+  as consultas por base, suas datas nem os totais identificados e triados.
+  \item Não há registro do número de revisores por etapa, do grau de independência
+  entre eles ou da regra de resolução de divergências.
   \item Não houve pré-registro de protocolo.
   \item A documentação não permite reconstruir a extensão da leitura por
   revisor, nem verificar uma extração independente em duplicata.
-  \item A exclusão de Gall e Pigni~\citeano{gall2022} pelo critério CE3 ainda requer a
-  indicação nominal do estudo aprovado com o qual se verificou sobreposição.
-  \item Os estudos de Gomes, Rego e Trinta~\citeano{gomes2025} e de Kumar et al.
-  \cite{kumar2025} não tiveram o texto integral recuperado.
+  \item A exclusão de Gall e Pigni~\citeano{gall2022} pelo critério CE3 não pôde ser verificada porque o registro não identifica o estudo comparado.
+  \item Os estudos de Gomes, Rego e Trinta~\citeano{gomes2025} e de Kumar et al.~\citeano{kumar2025} não tiveram o texto integral recuperado.
 \end{itemize}
 
-Em razão dessas limitações, não é possível reproduzir integralmente as etapas de
-busca e triagem a partir deste relato. Por isso, o conjunto selecionado deve ser
-interpretado como o corpus de estudos aprovados nesta etapa do projeto, e não como
-uma cobertura exaustiva da totalidade da literatura sobre o tema.
+Essas limitações impedem a reprodução integral da busca e da triagem.
+As lacunas identificadas dizem respeito aos nove estudos selecionados.
+Não é possível inferir que a literatura sobre o tema tenha sido esgotada.
 
 \FloatBarrier
