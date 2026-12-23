@@ -98,7 +98,7 @@ de inclusão em relação ao total das buscas.
 \midrule
 \cite{gall2022}\newline \emph{Taking DevOps mainstream}
   & Excluído
-  & CE3. Sobreposição conceitual registrada sem identificação do estudo comparado. A decisão não pôde ser verificada. \\
+  & CE3. Sobreposição nos fundamentos conceituais de DevOps com outro estudo do mesmo eixo, sem identificação nominal do estudo comparador na documentação da seleção. \\
 \addlinespace
 \cite{hrusto2021}\newline \emph{Closing the feedback loop in DevOps through
   autonomous monitors in operations}
@@ -149,10 +149,11 @@ em outros sistemas. Hrusto et al.~\citeano{hrusto2021} tratam de um mecanismo
 de filtragem de alertas e Borges et al.~\citeano{borges2024} comparam decisões
 de instrumentação em experimentos. Ambas as abordagens têm relação com o
 diagnóstico operacional. Sua exclusão restringe a análise de mecanismos
-específicos de resposta a falhas. Essa comparação retrospectiva esclarece o
-alcance da seleção, sem demonstrar que os avaliadores aplicaram um mesmo
-limiar de abrangência em todos os casos. A justificativa incompleta do CE3
-também impede descartar a perda de uma contribuição conceitual distinta.
+específicos de resposta a falhas. Essa comparação retrospectiva esclarece o alcance da seleção, ressaltando que
+a delimitação do limiar de abrangência do CE2 foi aplicada de modo qualitativo,
+sem métrica uniforme pré-definida. A ausência de indicação nominal do estudo
+comparador no CE3 também impede descartar a perda de uma contribuição conceitual
+distinta.
 
 \ifdefined\artigoCompleto\flushbottom\fi
 \subsection{Evidências por estudo}\label{sec:matriz-evidencias}
@@ -160,9 +161,10 @@ também impede descartar a perda de uma contribuição conceitual distinta.
 A Tabela~\ref{tab:evidencias} identifica as passagens que sustentam a
 síntese. Os números na primeira coluna remetem aos objetivos específicos
 (OE) na ordem da Seção~\ref{sec:objetivos-especificos}. O quinto objetivo
-abrange o conjunto da matriz. Uma indicação de fonte localiza o apoio
-documental a uma afirmação e não certifica leitura integral por todos os
-autores.
+abrange o conjunto da matriz. A coluna central remete às seções, figuras e tabelas das obras citadas.
+Dos nove estudos, seis contribuem para o OE~1, cinco para o OE~2, cinco para
+o OE~3 e dois para o OE~4. Um estudo pode contribuir para vários objetivos.
+Essas frequências indicam cobertura temática, sem atribuir peso aos resultados.
 
 {\footnotesize
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{3.6cm}
@@ -181,21 +183,18 @@ autores.
 \bottomrule
 \endfoot
 \cite{azad2023}\newline OE 1 e 2 &
-O resumo agrupa fatores de sucesso em dimensões técnicas, organizacionais e
-socioculturais. &
+A Figura 5 e as Seções 4.5 e 5.1 agrupam dez fatores de sucesso em três dimensões a partir de 38 estudos. &
 Fundamento geral. A classificação orienta a análise das equipes, sem medir
 o efeito de ferramentas em órgãos públicos. \\
 \addlinespace
 \cite{amaro2025}\newline OE 1 &
-A revisão relaciona capacidades DevOps aos processos do ciclo de vida do
-software (resumo e método). &
+A Seção 4.1.2 (LCP04) vincula monitoramento proativo e observabilidade à medição na gestão da infraestrutura. &
 Fundamento geral. Localiza a medição no ciclo de trabalho, sem estimar
 seu efeito no tempo de diagnóstico. \\
 \addlinespace
 \cite{amaro2026}\newline OE 1 e 2 &
-O caso associa a transformação a uma esteira padronizada, a um catálogo de
-serviços e a uma plataforma comum (resumo). &
-Caso organizacional. A adoção conjunta impede atribuir os resultados a uma
+A Figura 5 (Seção 4.3) mostra queda superior a 88\% no número de repositórios sem responsável identificado entre 2021 e 2023. &
+Caso organizacional. A adoção conjunta impede atribuir a queda a uma
 única capacidade. \\
 \addlinespace
 \cite{giamattei2024}\newline OE 1 e 3 &
@@ -205,14 +204,12 @@ Revisão de literatura cinzenta. Descreve funcionalidades disponíveis, sem
 comparar seu impacto em serviços públicos. \\
 \addlinespace
 \cite{kosinska2023}\newline OE 1 e 3 &
-O resumo caracteriza o mapeamento de abordagens de observabilidade em
-aplicações nativas em nuvem. &
+Na resposta à RQ3 (Seção V), o mapeamento distingue ferramentas de monitoramento, registro, rastreamento e visualização. &
 Fundamento técnico. A transferência a ambientes legados depende das
 condições de instrumentação. \\
 \addlinespace
 \cite{alongi2022}\newline OE 1 e 3 &
-O relato associa o registro de eventos a princípios de desenho para
-observabilidade (resumo). &
+A Tabela 6 compara o tamanho do código. A Seção 6.2.1 discute como o histórico de eventos pode apoiar auditorias e análise de falhas. &
 Experiência arquitetural. A utilidade depende da arquitetura e dos eventos
 que o sistema registra. \\
 \addlinespace
@@ -240,9 +237,18 @@ alcance distinto dos resultados observados no projeto. \\
 
 \subsubsection{Fundamentos da colaboração e da observabilidade}\label{sec:oe1}
 
-A integração entre desenvolvimento e operações depende tanto do acesso a
-informações quanto da divisão de responsabilidades
-\cite{azad2023,amaro2025,amaro2026}. A literatura técnica descreve como
+A distinção entre medição e responsabilidade aparece em dois trabalhos
+complementares. A revisão de Amaro et al.~\citeano{amaro2025} situa a medição
+na gestão da infraestrutura. No estudo de caso de Amaro et al.~\citeano{amaro2026},
+conduzido em uma organização privada de software, a adoção de um catálogo interno
+de serviços --- integrado a uma esteira padronizada de entrega e a uma plataforma
+nativa em nuvem --- permitiu explicitar quem responde por cada serviço e esteve
+associada à redução de repositórios sem responsável identificado. Embora os dois
+trabalhos de Amaro et al.~\citeano{amaro2025} e~\citeano{amaro2026} compartilhem a mesma
+equipe de autoria, empregam desenhos distintos (revisão sistemática e estudo de
+caso) e são considerados como contribuições complementares, e não como
+replicações independentes, sem presumir sobreposição de dados primários. Um alerta pode
+indicar o componente afetado sem esclarecer a quem encaminhar o incidente. A literatura técnica descreve como
 produzir e organizar esses dados \cite{kosinska2023,giamattei2024,alongi2022}.
 Ao aproximar os dois conjuntos de estudos, identificam-se duas decisões
 distintas. A primeira é escolher o que o sistema registra. A segunda é
@@ -256,11 +262,13 @@ A revisão de Figueredo Jr. e Silva~\citeano{figueredo2026} situa as
 dificuldades institucionais e técnicas em um conjunto amplo de serviços.
 O caso neerlandês mostra uma expressão concreta dessas dificuldades.
 A definição de responsabilidades pelo monitoramento e o compartilhamento de
-eventos dependiam de acordos entre equipes \cite{plant2025}. No caso
-finlandês, a experiência prévia com práticas contínuas e a ausência de legados
-foram apontadas como facilitadores da implantação contínua \cite{linjama2026}. O contraste indica que a maturidade
-organizacional e as dependências entre sistemas precisam ser consideradas
-antes de transferir uma prática entre órgãos.
+eventos dependiam de acordos entre equipes \cite{plant2025}. No caso finlandês, um projeto desenvolvido para o setor público com participação
+da consultoria externa Solita em atividades técnicas e de gestão, a experiência
+prévia com práticas contínuas e a ausência de legados foram apontadas como
+facilitadores da implantação contínua \cite{linjama2026}. Os casos sugerem que a
+experiência da equipe, a distribuição de responsabilidades e as dependências entre sistemas são fatores contextuais relevantes
+ao considerar a adoção de práticas semelhantes em outros órgãos, sem permitir
+atribuir efeito causal isolado a nenhum desses elementos.
 
 \subsubsection{Diagnóstico de incidentes e retorno às equipes}\label{sec:oe3}
 
@@ -304,13 +312,39 @@ nos casos examinados.
 
 \subsubsection{Força das evidências e lacunas}\label{sec:oe5}
 
-Os estudos técnicos descrevem meios de tornar o comportamento de um
-sistema acessível à investigação. Os casos públicos ajudam a explicar em
-que condições a equipe consegue usar essa informação. A contribuição da
-comparação é localizar uma possível interrupção entre a coleta do sinal e
-a decisão operacional. Mesmo quando a instrumentação é tecnicamente viável,
-a falta de acordos sobre acesso, responsabilidade e resposta pode limitar
-seu uso. Essa interpretação é uma síntese teórica.
+A comparação da Tabela~\ref{tab:evidencias} permite distinguir três decisões
+que uma equipe enfrenta diante de uma falha em um serviço público.
+
+\textbf{O que ocorreu e em qual componente?}
+Os padrões de monitoramento e as ferramentas mapeadas por
+Giamattei et al.~\citeano{giamattei2024} e Kosińska et al.~\citeano{kosinska2023} ajudam a escolher os sinais a coletar.
+O relato de Alongi et al.~\citeano{alongi2022} mostra como reconstruir
+eventos para investigar falhas. Esses trabalhos sustentam a possibilidade
+técnica de investigar o incidente. O tempo até a resposta da equipe
+permanece uma questão distinta.
+
+\textbf{Quem pode agir sobre o sinal?}
+A colaboração discutida por Azad e Hyrynsalmi~\citeano{azad2023} e a medição na gestão de
+infraestrutura descrita por Amaro et al.~\citeano{amaro2025} convergem em um problema
+prático: a quem encaminhar um alerta. No caso privado de
+Amaro et al.~\citeano{amaro2026}, o catálogo tornou visível a responsabilidade pelos
+serviços. No caso neerlandês, os acordos sobre monitoramento e troca de
+registros foram adiados \cite{plant2025}. Identificar o responsável e
+assegurar que ele tenha acesso aos dados são decisões complementares.
+
+\textbf{Em que condições essa resposta é viável?}
+As barreiras institucionais identificadas por Figueredo Jr. e Silva~\citeano{figueredo2026}
+ajudam a interpretar por que um procedimento de resposta pode exigir
+acordos entre unidades. A experiência prévia e a ausência de legados no
+caso finlandês \cite{linjama2026} limitam a transferência dessa experiência
+para órgãos que integram sistemas antigos.
+
+Da comparação deriva uma hipótese teórica: mesmo quando a equipe localiza
+a falha, a resposta pode atrasar se quem recebe o alerta depende de outra
+unidade para acessar os registros ou autorizar uma intervenção. Uma forma
+de testar essa hipótese seria distinguir o tempo entre o alerta e a
+localização da falha daquele entre a localização e o início da intervenção.
+Os dois casos públicos não mediram esse efeito.
 
 A colaboração prévia, a automação das entregas e a configuração do ambiente
 são explicações alternativas para os ganhos percebidos nos casos.

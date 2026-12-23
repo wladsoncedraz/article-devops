@@ -20,9 +20,15 @@ O relato metodológico adota como diretriz as recomendações do checklist PRISM
 de delineamentos analisados, não há meta-análise; consequentemente, medidas de
 efeito agregadas, testes estatísticos de heterogeneidade e análises de sensibilidade
 por síntese quantitativa não se aplicam a este desenho.
-A análise parte das publicações reunidas pelo grupo. O conjunto documentado permite reconstruir decisões de elegibilidade,
-mas não estimar a cobertura das buscas. O ano de 2026 delimita o período
-de publicação elegível e não indica cobertura de todo o ano.
+A pesquisa foi desenvolvida entre setembro e dezembro de 2026. O planejamento
+da revisão bibliográfica teve início em setembro, com a delimitação do tema, a
+definição dos objetivos de investigação e a organização dos procedimentos de
+levantamento da literatura. O levantamento bibliográfico foi conduzido em
+outubro de 2026, contemplando publicações de 2020 a 2026; o ano de 2026
+delimita o período elegível e não indica cobertura integral do ano. A
+verificação da disponibilidade dos textos integrais ocorreu em 25 de outubro,
+seguida da consolidação da seleção bibliográfica em 26 de outubro de 2026, sem
+registro formal das datas individuais de cada consulta preliminar.
 
 Na condução da análise e da síntese, distinguem-se explicitamente três categorias de
 afirmação: (i) achados empíricos observados diretamente em organizações públicas;
@@ -100,18 +106,27 @@ CE4 & Fora do período, idioma ou tipo de documento previstos em CI1 e CI2. \\
 
 \subsection{Processo de seleção}\label{sec:processo-selecao}
 
-Os critérios CI1--CI4 e CE1--CE4 organizam o relato das decisões de seleção.
-Os registros disponíveis não permitem verificar em que momento cada critério
-foi definido. As decisões registradas dividem-se em três categorias: \emph{aprovada},
-\emph{excluída com código de exclusão} e \emph{texto integral não recuperado}. Esta
-última categoria não constitui exclusão por demérito científico: indica apenas que o
-texto completo não pôde ser avaliado quanto ao conteúdo e, por esse motivo, a obra
-não integra o conjunto aprovado.
+A identificação das publicações ocorreu mediante buscas exploratórias na
+internet e compartilhamento de referências entre os pesquisadores, considerando
+a pertinência temática aos três eixos de investigação. Os links das 14 publicações remetem a
+ScienceDirect, SpringerLink, Wiley Online Library, IEEE Xplore e Taylor \&
+Francis/Figshare. A lista identifica as plataformas de acesso aos trabalhos,
+sem pressupor buscas sistemáticas em cada uma delas.
 
-O fluxo das decisões documentadas está representado na Figura~\ref{fig:prisma}. Os
-quantitativos das etapas iniciais de identificação nas bases de dados e de triagem
-por título e resumo ainda não estão consolidados nesta versão, razão pela qual
-constam como pendentes no fluxograma.
+A seleção preliminar considerou títulos, resumos, aderência aos objetivos da
+pesquisa e disponibilidade dos textos integrais, estruturada pelos critérios
+CI1--CI4 e CE1--CE4, que não foram formalizados em protocolo prévio datado.
+As decisões de elegibilidade foram sistematizadas individualmente em três
+categorias: \emph{aprovada}, \emph{excluída com código de exclusão} e
+\emph{texto integral não recuperado}. Esta última categoria não constitui
+exclusão por demérito científico: indica apenas que o texto completo não pôde
+ser obtido para avaliação de conteúdo e, por esse motivo, a obra não integra o
+conjunto aprovado.
+
+O fluxo das decisões documentadas está representado na Figura~\ref{fig:prisma}.
+Como as etapas iniciais de busca exploratória e triagem preliminar não tiveram
+contabilização formal dos totais brutos recuperados, os quantitativos dessas
+duas fases constam sem contagem documentada no fluxograma.
 
 \begin{figure}[htbp]
 \centering
@@ -122,8 +137,8 @@ constam como pendentes no fluxograma.
   pend/.style={box, dashed},
   arr/.style={-{Stealth[length=2.2mm]}, thick}
 ]
-\node[pend] (id) {Registros identificados nas buscas\\\emph{[não consolidado nesta versão]}};
-\node[pend, below=of id] (tri) {Registros triados por título e resumo\\\emph{[não consolidado nesta versão]}};
+\node[pend] (id) {Registros identificados nas buscas\\\emph{[total não documentado]}};
+\node[pend, below=of id] (tri) {Registros triados por título e resumo\\\emph{[total não documentado]}};
 \node[box, below=of tri] (doc) {Publicações documentadas (14)};
 \node[box, right=of doc] (nr) {Texto integral não recuperado (2)};
 \node[box, below=of doc] (el) {Decisões de elegibilidade (12)};
@@ -137,19 +152,20 @@ constam como pendentes no fluxograma.
 \draw[arr] (el) -- (ok);
 \end{tikzpicture}
 \caption{Fluxo das decisões de seleção. Caixas com linhas tracejadas indicam etapas
-cujos quantitativos ainda não estão consolidados nesta versão.}\label{fig:prisma}
+sem contagens documentadas.}\label{fig:prisma}
 \end{figure}
 
-Das 14 publicações documentadas, nove compõem o corpus
-aprovado da revisão (distribuídas em três estudos por eixo temático, conforme a
-Tabela~\ref{tab:matriz}). Três publicações foram excluídas: duas pelo critério CE2
---- \cite{hrusto2021}, por investigar uma solução específica de monitoramento
-autônomo e filtragem de alertas, e \cite{borges2024}, por concentrar-se em
-experimentos arquiteturais com injeção de falhas --- e uma pelo critério CE3 ---
-\cite{gall2022}, em razão de duplicidade no tratamento dos fundamentos conceituais
-de DevOps. O registro de exclusão não identifica a obra usada na comparação,
-o que impede confirmar a redundância pelo CE3. Outras duas publicações permaneceram
-na categoria de texto integral não recuperado \cite{gomes2025,kumar2025}.
+Das 14 publicações consideradas, duas não tiveram seus textos integrais
+recuperados \cite{gomes2025,kumar2025}. Das 12 submetidas à avaliação de
+elegibilidade, três foram excluídas mediante aplicação dos critérios
+estabelecidos: duas pelo critério CE2 --- \cite{hrusto2021}, por investigar uma
+solução específica de monitoramento autônomo e filtragem de alertas, e
+\cite{borges2024}, por concentrar-se em experimentos arquiteturais com injeção
+de falhas --- e uma pelo critério CE3 --- \cite{gall2022}, em razão de
+duplicidade no tratamento dos fundamentos conceituais de DevOps, sem indicação
+nominal do estudo comparador na documentação da seleção. O corpus final
+compreendeu nove estudos aprovados, distribuídos igualmente em três estudos por
+eixo temático, conforme a Tabela~\ref{tab:matriz}.
 
 \ifdefined\artigoCompleto
 As Tabelas~\ref{tab:aprovados}, \ref{tab:reprovados} e~\ref{tab:nao-recuperados}
@@ -178,10 +194,13 @@ e o Decreto n.º 12.069/2024 (Estratégia Nacional de Governo Digital 2024--2027
 \subsection{Extração de dados e estratégia de síntese}\label{sec:extracao}
 
 A unidade de extração é a publicação. A Tabela~\ref{tab:matriz} identifica o
-desenho e a passagem que permite conferir a classificação de cada estudo.
-Essa indicação não mede a extensão da leitura realizada pelos revisores.
-A síntese relaciona cada achado ao contexto, à prática e ao objetivo que ele
-ajuda a responder. As informações sobre o setor público recebem interpretação
+desenho declarado e a passagem que permite conferir a classificação metodológica
+de cada estudo, sem implicar extração independente em duplicata.
+A síntese narrativa organiza os achados de forma qualitativa por objetivo
+específico (OE 1 a OE 5), relacionando cada contribuição ao contexto, à
+prática estudada e ao objetivo que ela ajuda a responder, mantendo a distinção
+entre achados empíricos no setor público, fundamentos técnicos gerais e
+inferências teóricas. As informações sobre o setor público recebem interpretação
 direta apenas quando o próprio estudo trata desse contexto. A aplicação de
 mecanismos técnicos a outro ambiente é apresentada como inferência.
 \ifdefined\artigoCompleto
@@ -197,19 +216,19 @@ cada contribuição. A Seção~\ref{sec:discussao} desenvolve a comparação.
 \toprule
 \textbf{Estudo} & \textbf{Desenho declarado} & \textbf{Eixo} & \textbf{Fonte da classificação} \\
 \midrule
-\cite{azad2023} & Revisão sistemática de literatura & 1 & Título \\
+\cite{azad2023} & Revisão sistemática de literatura & 1 & Seção 3.2 \\
 \addlinespace
-\cite{amaro2025} & Revisão sistemática de literatura & 1 & Título e método \\
+\cite{amaro2025} & Revisão sistemática de literatura & 1 & Seção 3 \\
 \addlinespace
-\cite{amaro2026} & Estudo de caso & 1 & Título \\
+\cite{amaro2026} & Estudo de caso & 1 & Seções 3.1 a 3.3 \\
 \addlinespace
-\cite{giamattei2024} & Revisão sistemática de literatura cinzenta & 2 & Título \\
+\cite{giamattei2024} & Revisão sistemática de literatura cinzenta & 2 & Seção 3, desenho do estudo \\
 \addlinespace
-\cite{kosinska2023} & Mapeamento sistemático & 2 & Resumo \\
+\cite{kosinska2023} & Mapeamento sistemático & 2 & Seção III.C, seleção dos estudos \\
 \addlinespace
-\cite{alongi2022} & Relato de experiência & 2 & Título \\
+\cite{alongi2022} & Relato de experiência & 2 & Seção 6, avaliação das aplicações \\
 \addlinespace
-\cite{figueredo2026} & Revisão sistemática & 3 & Resumo do estudo \\
+\cite{figueredo2026} & Revisão sistemática & 3 & Seção de metodologia (ProKnow-C e PRISMA) \\
 \addlinespace
 \cite{plant2025} & \emph{Action Design Research}, estudo longitudinal de 13 meses & 3 & Método e plano de transição \\
 \addlinespace
@@ -237,29 +256,32 @@ literatura cinzenta. Esse exame orienta a interpretação e não produz uma
 pontuação de qualidade. A diversidade de desenhos exige justificar a adequação
 de qualquer instrumento antes de aplicá-lo ao conjunto.
 
-\subsection{Limitações do método}\label{sec:limitacoes-metodo}
+\subsection{Limitações da pesquisa}\label{sec:limitacoes-metodo}
 
-Reconhecem-se as seguintes limitações metodológicas nesta versão do trabalho:
+A interpretação dos resultados deve considerar a heterogeneidade dos desenhos
+metodológicos, a diversidade dos contextos organizacionais e a representatividade
+dos estudos diretamente relacionados à Administração Pública. Dos nove estudos
+selecionados, apenas dois apresentam investigações empíricas no setor público
+\cite{plant2025,linjama2026}. Essa composição restringe a generalização dos
+resultados para organizações públicas com diferentes níveis de maturidade
+tecnológica, estruturas de governança e condições operacionais, além de não
+permitir estabelecer relações causais sobre ganhos operacionais em órgãos
+públicos brasileiros.
 
-\begin{itemize}
-  \item As bases de dados consultadas, as estratégias de busca, as datas de execução
-  das buscas e o número de registros identificados e triados por base ainda não estão
-  documentados nesta versão.
-  \item O número de revisores envolvidos em cada etapa, o grau de independência entre
-  eles e a regra formal de resolução de divergências não estão documentados nesta
-  versão.
-  \item Não houve pré-registro de protocolo.
-  \item A documentação não permite reconstruir a extensão da leitura por
-  revisor, nem verificar uma extração independente em duplicata.
-  \item A exclusão de Gall e Pigni~\citeano{gall2022} pelo critério CE3 ainda requer a
-  indicação nominal do estudo aprovado com o qual se verificou sobreposição.
-  \item Os estudos de Gomes, Rego e Trinta~\citeano{gomes2025} e de Kumar et al.
-  \cite{kumar2025} não tiveram o texto integral recuperado.
-\end{itemize}
+O compartilhamento de referências pode ter favorecido estudos já conhecidos
+pelos pesquisadores. Também é possível que experiências com resultados
+desfavoráveis tenham menor visibilidade nas publicações. A magnitude
+desses possíveis vieses de seleção e de publicação não foi estimada.
 
-Em razão dessas limitações, não é possível reproduzir integralmente as etapas de
-busca e triagem a partir deste relato. Por isso, o conjunto selecionado deve ser
-interpretado como o corpus de estudos aprovados nesta etapa do projeto, e não como
-uma cobertura exaustiva da totalidade da literatura sobre o tema.
+A abrangência da revisão também está condicionada às estratégias exploratórias
+de identificação empregadas e à disponibilidade dos textos integrais, tendo
+duas publicações permanecido fora do corpus por indisponibilidade do texto
+completo \cite{gomes2025,kumar2025}. No plano procedimental, não houve
+pré-registro de protocolo, contabilização formal dos totais preliminares de
+busca e triagem, registro de dupla extração independente nem indicação nominal
+do estudo comparador na exclusão por CE3 \cite{gall2022}. Essas condições
+restringem a reprodução integral das etapas iniciais de busca e triagem; assim,
+as conclusões correspondem ao conjunto de nove estudos analisados, sem pretensão
+de esgotar a literatura existente sobre o tema.
 
 \FloatBarrier
