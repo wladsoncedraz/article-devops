@@ -2,6 +2,8 @@
 % Fonte compartilhada por main.tex e atividade-03.tex.
 % Remissões ao artigo com numeração de apoio na entrega avulsa.
 \newcommand{\secaoArtigo}[2]{\ifdefined\artigoCompleto\ref{#1}\else#2\fi}
+% evita que a Tabela 3, maior nesta versão, ocupe sozinha uma página
+\renewcommand{\floatpagefraction}{0.85}
 \section{Metodologia}\label{sec:metodologia}
 
 \subsection{Caracterização e desenho do estudo}\label{sec:desenho}
@@ -104,6 +106,32 @@ CE4 & Fora do período, idioma ou tipo de documento previstos em CI1 e CI2. \\
 \end{tabularx}
 \end{table}
 
+A redação dos critérios mudou depois da seleção. O histórico de versões do
+manuscrito registra três momentos:
+
+\begin{itemize}
+  \item \textbf{26 de outubro de 2026}, data da consolidação da seleção. CE2
+  excluía ``estudos com abordagem técnica muito específica, fora do recorte
+  adotado'', e CE3, ``contribuições predominantemente sobrepostas às de outros
+  trabalhos priorizados, sem acréscimo considerado essencial à síntese''.
+  \item \textbf{3 de dezembro.} CE2 passou a exigir a ausência de análise da adoção
+  de observabilidade. CE3 passou a exigir a indicação nominal do estudo com
+  conteúdo sobreposto. CI3 passou a detalhar o vínculo exigido no Eixo 3, e CI4, a
+  contribuição a um objetivo específico.
+  \item \textbf{15 de dezembro.} CE2 recebeu os termos ``recorte experimental
+  isolado'' e ``análise abrangente'', que formam a redação da
+  Tabela~\ref{tab:exclusao}.
+\end{itemize}
+
+As decisões de seleção são, portanto, anteriores à redação atual. O histórico não
+registra nova aplicação dos critérios ao conjunto após cada ajuste. Por isso, a
+redação final foi reaplicada em dezembro às 14 publicações documentadas, com o
+resultado na
+\ifdefined\artigoCompleto Tabela~\ref{tab:reaplicacao}\else Tabela 6 do artigo
+completo\fi. A reaplicação não teve dupla avaliação independente e ocorreu com os estudos e a hipótese já
+conhecidos. Ela dá transparência às decisões, mas não elimina o viés da ordem em que
+foram tomadas.
+
 \subsection{Processo de seleção}\label{sec:processo-selecao}
 
 A identificação das publicações ocorreu mediante buscas exploratórias na
@@ -117,11 +145,11 @@ A seleção preliminar considerou títulos, resumos, aderência aos objetivos da
 pesquisa e disponibilidade dos textos integrais, estruturada pelos critérios
 CI1--CI4 e CE1--CE4, que não foram formalizados em protocolo prévio datado.
 As decisões de elegibilidade foram sistematizadas individualmente em três
-categorias: \emph{aprovada}, \emph{excluída com código de exclusão} e
+categorias: \emph{incluída}, \emph{excluída com código de exclusão} e
 \emph{texto integral não recuperado}. Esta última categoria não constitui
 exclusão por demérito científico: indica apenas que o texto completo não pôde
 ser obtido para avaliação de conteúdo e, por esse motivo, a obra não integra o
-conjunto aprovado.
+conjunto de estudos incluídos.
 
 O fluxo das decisões documentadas está representado na Figura~\ref{fig:prisma}.
 Como as etapas iniciais de busca exploratória e triagem preliminar não tiveram
@@ -140,10 +168,10 @@ duas fases constam sem contagem documentada no fluxograma.
 \node[pend] (id) {Registros identificados nas buscas\\\emph{[total não documentado]}};
 \node[pend, below=of id] (tri) {Registros triados por título e resumo\\\emph{[total não documentado]}};
 \node[box, below=of tri] (doc) {Publicações documentadas (14)};
-\node[box, right=of doc] (nr) {Texto integral não recuperado (2)};
-\node[box, below=of doc] (el) {Decisões de elegibilidade (12)};
-\node[box, right=of el] (ex) {Excluídos (3)\\CE2 (2) e CE3 (1)};
-\node[box, below=of el] (ok) {Estudos incluídos (9)\\(Tabela~\ref{tab:matriz})};
+\node[box, right=of doc] (nr) {Texto integral não recuperado (3)};
+\node[box, below=of doc] (el) {Decisões de elegibilidade (11)};
+\node[box, right=of el] (ex) {Excluídos (0)};
+\node[box, below=of el] (ok) {Estudos incluídos (11)\\(Tabela~\ref{tab:matriz})};
 \draw[arr] (id) -- (tri);
 \draw[arr] (tri) -- (doc);
 \draw[arr] (doc) -- (nr);
@@ -155,21 +183,32 @@ duas fases constam sem contagem documentada no fluxograma.
 sem contagens documentadas.}\label{fig:prisma}
 \end{figure}
 
-Das 14 publicações consideradas, duas não tiveram seus textos integrais
-recuperados \cite{gomes2025,kumar2025}. Das 12 submetidas à avaliação de
-elegibilidade, três foram excluídas mediante aplicação dos critérios
-estabelecidos: duas pelo critério CE2 --- \cite{hrusto2021}, por investigar uma
-solução específica de monitoramento autônomo e filtragem de alertas, e
-\cite{borges2024}, por concentrar-se em experimentos arquiteturais com injeção
-de falhas --- e uma pelo critério CE3 --- \cite{gall2022}, em razão de
-duplicidade no tratamento dos fundamentos conceituais de DevOps, sem indicação
-nominal do estudo comparador na documentação da seleção. O corpus final
-compreendeu nove estudos aprovados, distribuídos igualmente em três estudos por
-eixo temático, conforme a Tabela~\ref{tab:matriz}.
+Das 14 publicações consideradas, três não tiveram seus textos integrais
+recuperados \cite{gall2022,gomes2025,kumar2025}. Das 11 submetidas à avaliação de
+elegibilidade, nenhuma foi excluída. O corpus compreende 11 estudos: três no Eixo 1,
+cinco no Eixo 2 e três no Eixo 3, conforme a Tabela~\ref{tab:matriz}.
+
+A seleção de outubro
+excluía por CE2 os estudos de Hrusto et al.~\citeano{hrusto2021} e de Borges et
+al.~\citeano{borges2024}. A comparação dos textos integrais mostra que o critério,
+aplicado do mesmo modo, não os separa de Alongi et al.~\citeano{alongi2022}, que
+havia sido incluído. Lido ao pé da letra, CE2 alcançaria os três. Aqui eles recebem o
+mesmo tratamento e são incluídos como exceção declarada a esse critério, com os limites de
+cada um registrados
+\ifdefined\artigoCompleto na Tabela~\ref{tab:evidencias}\else na matriz de evidências
+do artigo completo\fi.
+
+A situação de Gall e Pigni~\citeano{gall2022} foi corrigida em dezembro. A seleção
+de outubro registrava a exclusão dessa obra por CE3, sem nomear o estudo com
+conteúdo sobreposto. A verificação de disponibilidade de 25 de outubro não havia apontado o problema, mas
+constatou-se depois que apenas o resumo estava disponível. Sem
+o texto integral, exigido por CI2, não há base para afirmar sobreposição de
+conteúdo, e a publicação passa a constar como texto integral não recuperado.
+Nenhum estudo permanece excluído por CE3.
 
 \ifdefined\artigoCompleto
-As Tabelas~\ref{tab:aprovados}, \ref{tab:reprovados} e~\ref{tab:nao-recuperados}
-da Seção~\ref{sec:avaliacao} discriminam as três categorias.
+As Tabelas~\ref{tab:aprovados} e~\ref{tab:nao-recuperados} da
+Seção~\ref{sec:avaliacao} discriminam os estudos incluídos e os não recuperados.
 \fi
 
 \subsection{Fontes complementares e contexto normativo}\label{sec:fontes-complementares}
@@ -178,10 +217,30 @@ Gomes, Rego e Trinta~\citeano{gomes2025} foram consultados exclusivamente pelo r
 editorial, como referência conceitual complementar sobre observabilidade em aplicações
 baseadas em microsserviços, usada na articulação com o Eixo 3
 (Administração Pública). Como o texto integral não foi recuperado, o estudo permanece
-fora do conjunto dos nove aprovados e não é contabilizado no corpus da revisão;
+fora do conjunto de estudos incluídos e não é contabilizado no corpus da revisão;
 todas as atribuições a essa obra limitam-se estritamente ao conteúdo do resumo.
-Kumar et al.~\citeano{kumar2025} também não tiveram o texto integral recuperado e não
-integram o corpus.
+Os trabalhos de Gall e Pigni~\citeano{gall2022} e de Kumar et
+al.~\citeano{kumar2025} também não tiveram o texto integral recuperado. Eles não
+integram o corpus nem fundamentam afirmações deste artigo.
+
+Seis trabalhos foram consultados em dezembro, depois de concluída a seleção, e são
+citados apenas como trabalhos relacionados. Silva, Justino e
+Adachi~\citeano{silva2022} relatam a reengenharia de um sistema da Secretaria de
+Estado da Tributação do Rio Grande do Norte, com práticas DevOps e monitoramento de
+registros. Luz, Pinto e Bonifácio~\citeano{luz2018} relatam a adoção de DevOps no
+Tribunal de Contas da União. Faseeha et al.~\citeano{faseeha2025} revisam ferramentas de
+observabilidade em microsserviços e tratam como problemas em aberto a correlação dos três sinais em tempo real
+e o controle de acesso a dados de usuários (Seções VII.B e VII.E da obra). Amaro, Pereira e Mira da
+Silva~\citeano{amaro2024}, Chen et al.~\citeano{chen2020} e Wang et al.~\citeano{wang2023}
+tratam de medidas de tempo de incidentes, usadas
+\ifdefined\artigoCompleto na Seção~\ref{sec:oe5}\else na Seção 4.3.5 do artigo completo\fi.
+De Wang et al., consultaram-se o resumo e a introdução. Luz et al. é anterior a 2020, fora do período de CI1, e já figura entre os
+estudos de Azad e Hyrynsalmi~\citeano{azad2023} e nas referências de Amaro et al.~\citeano{amaro2025}. Silva et al. é potencialmente elegível pelo Eixo 3: foi publicado em 2022, em inglês, e trata de DevOps em um órgão
+público. Faltaria avaliá-lo pelos critérios de exclusão, sobretudo CE2. Os seis trabalhos ficam
+fora do corpus porque não constam entre as 14 publicações documentadas e porque incluir só os
+encontrados agora, sem uma busca definida, repetiria o problema da seleção original. Hrusto et al. e
+Borges et al. já estavam entre as 14. A ausência do caso
+do Rio Grande do Norte é um limite de cobertura desta revisão.
 
 A legislação brasileira é utilizada como contexto normativo e institucional, não
 sendo contabilizada entre os estudos científicos nem tratada como comprovação
@@ -208,9 +267,9 @@ A Tabela~\ref{tab:evidencias} registra a passagem de apoio e o alcance de
 cada contribuição. A Seção~\ref{sec:discussao} desenvolve a comparação.
 \fi
 
-\begin{table}[htbp]
+\begin{table}[!htbp]
 \centering
-\caption{Desenho metodológico e eixo dos estudos aprovados.}\label{tab:matriz}
+\caption{Desenho metodológico e eixo dos estudos incluídos.}\label{tab:matriz}
 \footnotesize
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3.9cm}>{\raggedright\arraybackslash}p{3.5cm}>{\raggedright\arraybackslash}p{1cm}>{\raggedright\arraybackslash}X@{}}
 \toprule
@@ -228,20 +287,24 @@ cada contribuição. A Seção~\ref{sec:discussao} desenvolve a comparação.
 \addlinespace
 \cite{alongi2022} & Relato de experiência & 2 & Seção 6, avaliação das aplicações \\
 \addlinespace
-\cite{figueredo2026} & Revisão sistemática & 3 & Seção de metodologia (ProKnow-C e PRISMA) \\
+\cite{hrusto2021} & \emph{Design science}, estudo em uma empresa & 2 & Seções \emph{Research Approach} e \emph{Case Description}, sem numeração \\
 \addlinespace
-\cite{plant2025} & \emph{Action Design Research}, estudo longitudinal de 13 meses & 3 & Método e plano de transição \\
+\cite{borges2024} & Modelo de decisão com experimentos & 2 & Seções 3 e 6 \\
 \addlinespace
-\cite{linjama2026} & Estudo de caso qualitativo & 3 & Método e limites de validade \\
+\cite{figueredo2026} & Revisão sistemática & 3 & Seção 3 (ProKnow-C e PRISMA) \\
+\addlinespace
+\cite{plant2025} & \emph{Action Design Research}, estudo longitudinal de 13 meses & 3 & Seções 3 e 4.2.3 \\
+\addlinespace
+\cite{linjama2026} & Estudo de caso qualitativo & 3 & Seções 3 e 6.6 \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
-O conjunto inclui cinco estudos secundários e quatro primários. Dois primários
+O conjunto inclui cinco estudos secundários e seis primários. Dois primários
 investigam diretamente o setor público \cite{plant2025,linjama2026}. A síntese
 compara os trabalhos por objetivo, sem somar os participantes ou as publicações
-das revisões. A eventual sobreposição das fontes primárias permanece
-indeterminada. Assim, a recorrência de uma afirmação em vários textos não
+das revisões. A sobreposição das fontes primárias dessas revisões foi estimada só
+para as duas do Eixo 1\ifdefined\artigoCompleto{} (Seção~\ref{sec:matriz-evidencias})\fi. Assim, a recorrência de uma afirmação em vários textos não
 equivale a múltiplas confirmações independentes.
 
 \subsection{Avaliação de qualidade e risco de viés}\label{sec:qualidade}
@@ -260,7 +323,7 @@ de qualquer instrumento antes de aplicá-lo ao conjunto.
 
 A interpretação dos resultados deve considerar a heterogeneidade dos desenhos
 metodológicos, a diversidade dos contextos organizacionais e a representatividade
-dos estudos diretamente relacionados à Administração Pública. Dos nove estudos
+dos estudos diretamente relacionados à Administração Pública. Dos 11 estudos
 selecionados, apenas dois apresentam investigações empíricas no setor público
 \cite{plant2025,linjama2026}. Essa composição restringe a generalização dos
 resultados para organizações públicas com diferentes níveis de maturidade
@@ -275,13 +338,15 @@ desses possíveis vieses de seleção e de publicação não foi estimada.
 
 A abrangência da revisão também está condicionada às estratégias exploratórias
 de identificação empregadas e à disponibilidade dos textos integrais, tendo
-duas publicações permanecido fora do corpus por indisponibilidade do texto
-completo \cite{gomes2025,kumar2025}. No plano procedimental, não houve
+três publicações permanecido fora do corpus por indisponibilidade do texto
+completo \cite{gall2022,gomes2025,kumar2025}. No plano procedimental, não houve
 pré-registro de protocolo, contabilização formal dos totais preliminares de
-busca e triagem, registro de dupla extração independente nem indicação nominal
-do estudo comparador na exclusão por CE3 \cite{gall2022}. Essas condições
+busca e triagem nem registro de dupla extração independente. Além disso, a
+redação dos critérios foi ajustada após a seleção
+(Seção~\ref{sec:criterios}), o que impede tratá-los como regra fixada antes das
+decisões. Essas condições
 restringem a reprodução integral das etapas iniciais de busca e triagem; assim,
-as conclusões correspondem ao conjunto de nove estudos analisados, sem pretensão
+as conclusões correspondem ao conjunto de 11 estudos analisados, sem pretensão
 de esgotar a literatura existente sobre o tema.
 
 \FloatBarrier

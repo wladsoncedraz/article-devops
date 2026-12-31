@@ -1,6 +1,6 @@
 \section{Considerações finais}\label{sec:consideracoes}
 
-A síntese dos nove estudos sugere que a observabilidade pode oferecer às
+A síntese dos onze estudos sugere que a observabilidade pode oferecer às
 equipes de desenvolvimento e operações uma base comum para investigar
 falhas e decidir como responder a elas em serviços públicos. Para que essa informação oriente uma decisão, as equipes
 precisam conseguir correlacionar os sinais, definir quem analisa os alertas e
@@ -15,8 +15,31 @@ evidência disponível não permite estimar quanto a observabilidade, isoladamen
 reduziria o tempo de diagnóstico em órgãos brasileiros.
 
 A documentação incompleta da seleção e a ausência de avaliação formal do risco
-de viés restringem a generalização. Estudos futuros em serviços públicos
-brasileiros poderiam comparar incidentes de gravidade semelhante antes e depois
-da instrumentação, registrando mudanças simultâneas na automação, nas equipes
-e nas regras de acesso. Essa comparação ajudaria a distinguir a disponibilidade
-de sinais do uso efetivo desses sinais nas decisões operacionais.
+de viés restringem a generalização. O ajuste da redação dos critérios depois da
+seleção também recomenda cautela na leitura do conjunto.
+
+A articulação dos três eixos sugere observar três momentos em cada incidente: o alerta, a
+localização da falha e o início da intervenção. Sinais, acesso aos registros,
+responsabilidade e autorização podem pesar em mais de um trecho, e a contenção pode começar
+antes da localização. Se a hipótese deste
+artigo estiver correta, melhorar a telemetria sem tratar acesso e responsabilidade
+reduziria só parte desse tempo. O caso de Hrusto et al.~\citeano{hrusto2021}, em que alertas
+frequentes ficavam sem responsável, é compatível com essa leitura, mas não mediu o tempo de
+resposta. Não se identificou, nos estudos selecionados, medição separada desses trechos.
+
+Nem todas essas leituras têm a mesma base. As barreiras organizacionais, a pendência sobre acesso
+aos registros e a falta de medição em órgãos brasileiros se mantêm com os oito estudos que
+atendem a CE2 na leitura literal, assim como a hipótese, com menos apoio. Três pontos dependem dos estudos
+incluídos por exceção: os alertas sem responsável vêm só de Hrusto et al., a crítica às
+medidas de tempo, só de Borges et al., e o custo de instrumentar, de Alongi et al. e Borges et al.
+
+Pesquisas em serviços públicos brasileiros poderiam registrar os três momentos, e a ordem
+em que ocorrem, em incidentes de gravidade semelhante,
+antes e depois da instrumentação. Sem comparador, porém, o antes e depois confunde a
+instrumentação com outras mudanças. O ideal é ter um grupo de comparação ou uma série ao longo do tempo. O registro deveria incluir o momento em que o acesso aos
+dados foi concedido, o tempo de aprovação da mudança, a participação de empresas contratadas,
+a existência de reversão automatizada e as mudanças simultâneas na automação e nas equipes. Medidas de tempo são
+influenciadas por muitos fatores e, segundo Borges et al.~\citeano{borges2024}, grosseiras
+para avaliar escolhas de observabilidade. Convém combiná-las com testes que verifiquem se
+falhas conhecidas ficam visíveis. Essa comparação ajudaria a distinguir
+a disponibilidade de sinais do uso efetivo desses sinais nas decisões operacionais.

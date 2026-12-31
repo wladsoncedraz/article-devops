@@ -9,13 +9,13 @@ Documento auxiliar de revisão, **não** integrante do PDF de submissão.
 | OE1 — fundamentos | 2.1, 2.2; Azad (2023), Amaro (2025, 2026), Kosińska (2023), Alongi (2022) | Caracterização conceitual | Categorias de práticas/capacidades, sem validação experimental |
 | OE2 — desafios | 2.3.1–2.3.2; Plant (2025), Figueredo Jr. e Silva (2026), Linjama e Granlund (2026) | Identificação e comparação de barreiras documentadas | Distinguir barreiras reais do setor público de possível pertinência à observabilidade |
 | OE3 — contribuições | 2.2 e 2.3.3; Kosińska (2023), Giamattei (2024), Plant (2025) | Síntese das possibilidades de diagnóstico e feedback | Não converter potencial técnico em ganho causal comprovado no Brasil |
-| OE4 — governança e dados | 2.3.2–2.3.3; legislação de 2018, 2021, 2024 | Contextualização normativa e análise de implicações | Normas complementares não contam entre os nove estudos selecionados |
+| OE4 — governança e dados | 2.3.2–2.3.3; legislação de 2018, 2021, 2024 | Contextualização normativa e análise de implicações | Normas complementares não contam entre os onze estudos selecionados |
 | OE5 — limites e lacunas | 2.3.1–2.3.3, seleção em §4 | Comparar força e contexto das evidências | Lacunas restritas ao corpus consultado; resultados e discussão ainda em desenvolvimento |
 
 ## Limites documentados
 
-- Os nove estudos incluídos não constituem evidência direta e suficiente de efeito causal da implementação de observabilidade em órgãos públicos brasileiros.
-- O uso de Gomes et al. (2025) está limitado ao resumo editorial e não altera o conjunto de nove estudos incluídos.
+- Os onze estudos incluídos não constituem evidência direta e suficiente de efeito causal da implementação de observabilidade em órgãos públicos brasileiros.
+- O uso de Gomes et al. (2025) está limitado ao resumo editorial e não altera o conjunto de estudos incluídos.
 - O fluxo de identificação/triagem PRISMA e o procedimento de síntese precisam de documentação adicional no artigo completo. Esta atividade não pode declarar esses passos como executados.
 - A reunião de 30/11/2026 atribuiu a Wellington Dorado e Wanderson Guedes uma proposta colaborativa de objetivos. O conteúdo integral dessa proposta não foi localizado nos arquivos do repositório consultados nesta execução; a decisão sobre arquitetura conceitual não está documentada como compromisso de implementação.
 

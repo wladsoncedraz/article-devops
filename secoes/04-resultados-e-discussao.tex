@@ -2,13 +2,12 @@
 
 \subsection{Seleção dos estudos}\label{sec:avaliacao}
 
-As decisões documentadas para esta revisão compreendem nove estudos
-aprovados (Tabela~\ref{tab:aprovados}), três estudos excluídos
-(Tabela~\ref{tab:reprovados}) e duas publicações com texto integral não
+As decisões documentadas para esta revisão compreendem 11 estudos
+incluídos (Tabela~\ref{tab:aprovados}) e três publicações com texto integral não
 recuperado (Tabela~\ref{tab:nao-recuperados}). O uso complementar do resumo
 de Gomes et al.~\citeano{gomes2025}, descrito na
 Seção~\ref{sec:fontes-complementares}, mantém a condição de texto integral
-não recuperado desse estudo e não altera o total de estudos aprovados.
+não recuperado desse estudo e não altera o total de estudos incluídos.
 
 A Figura~\ref{fig:prisma} apresenta o percurso das 14 publicações documentadas.
 A ausência das contagens de identificação e triagem impede calcular a proporção
@@ -17,12 +16,12 @@ de inclusão em relação ao total das buscas.
 {\footnotesize
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{4.2cm}
                     p{\dimexpr\linewidth-4.2cm-2\tabcolsep\relax}@{}}
-\caption{Estudos aprovados}\label{tab:aprovados}\\
+\caption{Estudos incluídos}\label{tab:aprovados}\\
 \toprule
 \textbf{Estudo} & \textbf{Justificativa} \\
 \midrule
 \endfirsthead
-\caption[]{Estudos aprovados (continuação)}\\
+\caption[]{Estudos incluídos (continuação)}\\
 \toprule
 \textbf{Estudo} & \textbf{Justificativa} \\
 \midrule
@@ -82,40 +81,20 @@ de inclusão em relação ao total das buscas.
   & Aborda a observabilidade como propriedade arquitetural de software,
     apresentando princípios e experiências práticas que complementam a
     fundamentação técnica sobre sistemas observáveis. \\
-\end{longtable}
-}
-
-% Mantém a distância natural entre a continuação da tabela e a próxima.
-\ifdefined\artigoCompleto\raggedbottom\fi
-\begin{table}[H]
-\centering
-\caption{Estudos excluídos}\label{tab:reprovados}
-\footnotesize
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{4.2cm}
-                                >{\raggedright\arraybackslash}p{2.2cm}X@{}}
-\toprule
-\textbf{Estudo} & \textbf{Decisão} & \textbf{Justificativa} \\
-\midrule
-\cite{gall2022}\newline \emph{Taking DevOps mainstream}
-  & Excluído
-  & CE3. Sobreposição nos fundamentos conceituais de DevOps com outro estudo do mesmo eixo, sem identificação nominal do estudo comparador na documentação da seleção. \\
 \addlinespace
 \cite{hrusto2021}\newline \emph{Closing the feedback loop in DevOps through
   autonomous monitors in operations}
-  & Excluído
-  & CE2. Investiga uma solução específica de monitoramento autônomo e filtragem de
-    alertas, em vez de uma análise abrangente da adoção de
-    observabilidade. \\
+  & Descreve, em uma empresa, como alertas frequentes ficam sem responsável e avalia um
+    filtro para reduzi-los, aproximando monitoramento e retorno às equipes. \\
 \addlinespace
 \cite{borges2024}\newline \emph{Informed and assessable observability design
   decisions in cloud-native microservice applications}
-  & Excluído
-  & CE2. Concentra-se em experimentos e decisões técnicas de observabilidade com
-    injeção de falhas, um recorte arquitetural especializado. \\
-\bottomrule
-\end{tabularx}
-\end{table}
+  & Propõe um modelo para decisões de observabilidade e mede sua relação com a detecção
+    de falhas e o custo de processamento em experimentos. \\
+\end{longtable}
+}
 
+\ifdefined\artigoCompleto\raggedbottom\fi
 \begin{table}[H]
 \centering
 \caption{Publicações com texto integral não recuperado}\label{tab:nao-recuperados}
@@ -124,178 +103,320 @@ de inclusão em relação ao total das buscas.
 \toprule
 \textbf{Estudo} & \textbf{Situação e uso no artigo} \\
 \midrule
+\cite{gall2022}\newline \emph{Taking DevOps mainstream: a critical review and
+  conceptual framework}
+  & Texto integral não recuperado; apenas o resumo estava disponível. Registrado
+    em outubro como exclusão por CE3 e reclassificado em dezembro
+    (Seção~\ref{sec:processo-selecao}). O estudo não integra o conjunto dos
+    estudos incluídos. \\
+\addlinespace
 \cite{gomes2025}\newline \emph{A systematic mapping study on observability of
   microservices-based applications}
   & Texto integral não recuperado. O resumo editorial é utilizado apenas
     como referência conceitual complementar
     (Seção~\ref{sec:fontes-complementares}); o estudo não integra o conjunto
-    dos nove estudos aprovados. \\
+    dos estudos incluídos. \\
 \addlinespace
 \cite{kumar2025}\newline \emph{A systematic literature review for
   investigating DevOps metrics to implement in software development
   organizations}
   & Texto integral não recuperado; o estudo não integra o conjunto dos
-    estudos aprovados. \\
+    estudos incluídos. \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
 \FloatBarrier
 
-A aplicação do CE2 exige distinguir o alcance de uma proposta do grau de
-detalhe de sua implementação. A contribuição de Alongi et al.~\citeano{alongi2022}
-inclui princípios de desenho arquitetural que podem orientar a instrumentação
-em outros sistemas. Hrusto et al.~\citeano{hrusto2021} tratam de um mecanismo
-de filtragem de alertas e Borges et al.~\citeano{borges2024} comparam decisões
-de instrumentação em experimentos. Ambas as abordagens têm relação com o
-diagnóstico operacional. Sua exclusão restringe a análise de mecanismos
-específicos de resposta a falhas. Essa comparação retrospectiva esclarece o alcance da seleção, ressaltando que
-a delimitação do limiar de abrangência do CE2 foi aplicada de modo qualitativo,
-sem métrica uniforme pré-definida. A ausência de indicação nominal do estudo
-comparador no CE3 também impede descartar a perda de uma contribuição conceitual
-distinta.
+Nenhum estudo consta como excluído nesta versão. A Tabela~\ref{tab:reaplicacao}
+mostra a redação final dos critérios reaplicada em dezembro às 14 publicações. CI1 foi lido como
+artigo revisado por pares, de periódico ou de anais. Isso abrange Borges et
+al.~\citeano{borges2024}, publicado em anais, e a revisão de Giamattei et
+al.~\citeano{giamattei2024}, que é revisada por pares embora analise literatura cinzenta.
+Para CE2, verificou-se se o estudo se limita a uma solução, protótipo ou experimento e se
+deixa de examinar amplamente a adoção de observabilidade.
+
+% Conferir a tabela com dois autores antes da submissão.
+\begin{table}[htbp]
+\centering
+\caption{Redação final dos critérios reaplicada em dezembro às 14 publicações.}\label{tab:reaplicacao}
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3.7cm}ccccccc>{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Publicação} & \textbf{Eixo} & \textbf{CI1} & \textbf{CI2} & \textbf{CI3--4} & \textbf{CE1, 4} & \textbf{CE2} & \textbf{CE3} & \textbf{Situação} \\
+\midrule
+\cite{azad2023} & 1 & S & S & S & N & N & N & Incluído \\
+\cite{amaro2025} & 1 & S & S & S & N & N & N & Incluído \\
+\cite{amaro2026} & 1 & S & S & S & N & N & N & Incluído \\
+\cite{giamattei2024} & 2 & S & S & S & N & N & N & Incluído \\
+\cite{kosinska2023} & 2 & S & S & S & N & N & N & Incluído \\
+\cite{alongi2022} & 2 & S & S & S & N & \textbf{L} & N & Incluído por exceção \\
+\cite{hrusto2021} & 2 & S & S & S & N & \textbf{L} & N & Incluído por exceção \\
+\cite{borges2024} & 2 & S & S & S & N & \textbf{L} & N & Incluído por exceção \\
+\cite{figueredo2026} & 3 & S & S & S & N & N & N & Incluído \\
+\cite{plant2025} & 3 & S & S & S & N & N & N & Incluído \\
+\cite{linjama2026} & 3 & S & S & S & N & N & N & Incluído \\
+\cite{gall2022} & -- & S & \textbf{N} & -- & -- & -- & -- & Não recuperado \\
+\cite{gomes2025} & -- & S & \textbf{N} & -- & -- & -- & -- & Não recuperado \\
+\cite{kumar2025} & -- & S & \textbf{N} & -- & -- & -- & -- & Não recuperado \\
+\bottomrule
+\end{tabularx}
+
+\vspace{2pt}
+{\footnotesize S: atende (CI) ou incide (CE). N: não atende ou não incide. L: incide na leitura literal.\\ Travessão: não avaliado por falta do texto integral.}
+\end{table}
+
+O critério CE2 não separa com nitidez três estudos do Eixo 2. Alongi et
+al.~\citeano{alongi2022} propõem princípios de desenho avaliados em provas de conceito e
+reconhecem validade externa limitada (Seção 6.4 da obra). Hrusto et
+al.~\citeano{hrusto2021} avaliam um filtro de alertas em uma empresa de bilhetagem de
+transporte público e Borges et al.~\citeano{borges2024} comparam decisões de instrumentação
+em experimentos. Na leitura literal, CE2 excluiria os três e deixaria oito estudos. Incluir
+os três evita aplicar o critério de forma desigual, mas aumenta o peso do Eixo 2 e de
+estudos com um único contexto. Como a mudança é posterior à seleção de outubro e considera a
+pertinência de dois deles à hipótese da Seção~\ref{sec:oe5}, há risco de seleção favorável
+a ela. Essa seção mostra o que resta da hipótese sem esses estudos.
 
 \ifdefined\artigoCompleto\flushbottom\fi
 \subsection{Evidências por estudo}\label{sec:matriz-evidencias}
 
-A Tabela~\ref{tab:evidencias} identifica as passagens que sustentam a
-síntese. Os números na primeira coluna remetem aos objetivos específicos
-(OE) na ordem da Seção~\ref{sec:objetivos-especificos}. O quinto objetivo
-abrange o conjunto da matriz. A coluna central remete às seções, figuras e tabelas das obras citadas.
-Dos nove estudos, seis contribuem para o OE~1, cinco para o OE~2, cinco para
-o OE~3 e dois para o OE~4. Um estudo pode contribuir para vários objetivos.
-Essas frequências indicam cobertura temática, sem atribuir peso aos resultados.
+A Tabela~\ref{tab:evidencias} identifica os resultados e as passagens que
+sustentam a síntese. As seções, tabelas e figuras indicadas nela são as da obra citada. A primeira coluna traz os objetivos específicos (OE), na ordem
+da Seção~\ref{sec:objetivos-especificos}, e a categoria de evidência definida na
+Seção~\ref{sec:desenho}: (i)~achado em organizações públicas ou (ii)~fundamento
+técnico geral. A revisão de Figueredo Jr. e Silva trata do setor público por fonte
+secundária, e por isso aparece na categoria (i) com essa ressalva. A categoria (iii), inferência teórica, não se aplica a estudos
+isolados. Ela identifica as articulações feitas na Seção~\ref{sec:discussao}. O
+quinto objetivo abrange o conjunto da matriz. Dos 11 estudos, sete contribuem para
+o OE~1 (três primários e quatro revisões), seis para o OE~2 (quatro e duas), sete para o
+OE~3 (cinco e duas) e dois para o OE~4 (um e uma). Um estudo pode
+contribuir para vários objetivos. Essas frequências indicam cobertura temática, sem
+atribuir peso aos resultados.
 
 {\footnotesize
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{3.6cm}
-  >{\raggedright\arraybackslash}p{5.25cm}
-  >{\raggedright\arraybackslash}p{\dimexpr\linewidth-8.85cm-4\tabcolsep\relax}@{}}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{2.9cm}
+  >{\raggedright\arraybackslash}p{7.3cm}
+  >{\raggedright\arraybackslash}p{\dimexpr\linewidth-10.2cm-4\tabcolsep\relax}@{}}
 \caption{Matriz de evidências e limites de interpretação por estudo.}\label{tab:evidencias}\\
 \toprule
-\textbf{Estudo e objetivos} & \textbf{Achado e localização na fonte} & \textbf{Alcance da evidência} \\
+\textbf{Estudo, objetivos e categoria} & \textbf{Resultado e localização na fonte} & \textbf{Alcance da evidência} \\
 \midrule
 \endfirsthead
 \caption[]{Matriz de evidências e limites de interpretação (continuação).}\\
 \toprule
-\textbf{Estudo e objetivos} & \textbf{Achado e localização na fonte} & \textbf{Alcance da evidência} \\
+\textbf{Estudo, objetivos e categoria} & \textbf{Resultado e localização na fonte} & \textbf{Alcance da evidência} \\
 \midrule
 \endhead
 \bottomrule
 \endfoot
-\cite{azad2023}\newline OE 1 e 2 &
-A Figura 5 e as Seções 4.5 e 5.1 agrupam dez fatores de sucesso em três dimensões a partir de 38 estudos. &
-Fundamento geral. A classificação orienta a análise das equipes, sem medir
-o efeito de ferramentas em órgãos públicos. \\
+\cite{azad2023}\newline OE 1 e 2\newline Categoria (ii) &
+Em 38 estudos, os autores identificaram cerca de 100 fatores (Seção 4.1) e os
+consolidaram em dez fatores críticos por codificação indutiva em três níveis (Seção
+3.6). Os dez se distribuem nas dimensões técnica (5), organizacional (3) e social e
+cultural (2) (Tabela 2). &
+Os dez fatores são categorias de síntese, sem frequência informada. Nenhum traz
+monitoramento ou observabilidade no nome. \\
 \addlinespace
-\cite{amaro2025}\newline OE 1 &
-A Seção 4.1.2 (LCP04) vincula monitoramento proativo e observabilidade à medição na gestão da infraestrutura. &
-Fundamento geral. Localiza a medição no ciclo de trabalho, sem estimar
-seu efeito no tempo de diagnóstico. \\
+\cite{amaro2025}\newline OE 1\newline Categoria (ii) &
+Relaciona 37 capacidades DevOps a 30 processos do ciclo de vida a partir de 102
+documentos (Resumo e Seções 2.2 e 3.2.2). A Seção 4.1.2 (LCP04) vincula monitoramento proativo e
+observabilidade à medição na gestão da infraestrutura. &
+Localiza a medição no ciclo de trabalho, sem estimar seu efeito no tempo de
+diagnóstico. \\
 \addlinespace
-\cite{amaro2026}\newline OE 1 e 2 &
-A Figura 5 (Seção 4.3) mostra queda superior a 88\% no número de repositórios sem responsável identificado entre 2021 e 2023. &
-Caso organizacional. A adoção conjunta impede atribuir a queda a uma
-única capacidade. \\
+\cite{amaro2026}\newline OE 1 e 2\newline Categoria (ii) &
+Mais de 1.100 repositórios não tinham responsável definido em 2021. O número absoluto caiu
+mais de 88\% até 2023, enquanto o total de repositórios subiu de 1.247 para 1.470
+(Seção 4.3 e Figura 5). No mesmo período, a taxa de falha em mudanças passou de 5\%
+para 1\%, e o escore de recuperação (MTTR), de 77 para 70 em 2022 e 73 em 2023 (Tabela 7). &
+Caso único em empresa privada, com 28 entrevistas. Os autores declaram associação, e
+não causa, e três iniciativas ocorreram juntas. O escore não traz unidade, e a fonte trata a queda como piora. \\
 \addlinespace
-\cite{giamattei2024}\newline OE 1 e 3 &
-A Seção 7.2 e a Tabela 15 classificam padrões de monitoramento, incluindo
-métricas, agregação de logs e rastreamento. &
-Revisão de literatura cinzenta. Descreve funcionalidades disponíveis, sem
-comparar seu impacto em serviços públicos. \\
+\cite{giamattei2024}\newline OE 1 e 3\newline Categoria (ii) &
+De 71 ferramentas, 11 seguem os seis padrões de monitoramento analisados. Sem contar essas 11,
+33 seguem o de métricas de aplicação, 28 o de agregação de logs e 17 o de rastreamento
+distribuído, e uma ferramenta pode seguir mais de um padrão (Seção 7.2 e Tabela 15). &
+Literatura cinzenta. Descreve funcionalidades disponíveis, sem comparar seu impacto. \\
 \addlinespace
-\cite{kosinska2023}\newline OE 1 e 3 &
-Na resposta à RQ3 (Seção V), o mapeamento distingue ferramentas de monitoramento, registro, rastreamento e visualização. &
-Fundamento técnico. A transferência a ambientes legados depende das
-condições de instrumentação. \\
+\cite{kosinska2023}\newline OE 1 e 3\newline Categoria (ii) &
+Em 56 estudos, as soluções mais populares são Prometheus (monitoramento), Fluentd
+(registro), Jaeger (rastreamento) e Grafana (visualização) (Seção V, RQ3). Apenas um
+estudo trata da observabilidade executada por várias equipes funcionais (Seção
+IV.B.2). &
+Mostra o predomínio do enfoque técnico. A transferência a ambientes legados depende
+da instrumentação. \\
 \addlinespace
-\cite{alongi2022}\newline OE 1 e 3 &
-A Tabela 6 compara o tamanho do código. A Seção 6.2.1 discute como o histórico de eventos pode apoiar auditorias e análise de falhas. &
-Experiência arquitetural. A utilidade depende da arquitetura e dos eventos
-que o sistema registra. \\
+\cite{alongi2022}\newline OE 1 e 3\newline Categoria (ii) &
+A versão observável aumentou as linhas de código em 26,9\% no servidor (de 1.920 para
+2.437), 36,5\% no cliente (de 2.122 para 2.897) e 93,7\% na aplicação orientada a serviços
+(de 754 para 1.461; a divisão dá 93,8\%) (Tabela 6). A Seção 6.2 atribui ao
+histórico de eventos apoio a auditorias e à análise de falhas. &
+Prova de conceito. Linhas de código aproximam o custo de desenvolvimento e não medem ganho de diagnóstico. \\
 \addlinespace
-\cite{figueredo2026}\newline OE 2 e 4 &
-A Tabela 5 reúne barreiras institucionais, tecnológicas, humanas e de
-segurança nos serviços digitais. &
-Evidência secundária sobre o setor público. As menções descrevem a
-digitalização em geral. \\
+\cite{hrusto2021}\newline OE 2 e 3\newline Categoria (ii) &
+Em 20 microsserviços, a equipe relatou gastar muito tempo decidindo quem assumiria os
+alertas, e ninguém assumia por completo os que se repetiam todos os dias (seção
+\emph{Problem Conceptualization}). Nos dados dos mesmos sete dias, o filtro proposto emitiu
+108 alertas, contra 211 das regras em uso (seção \emph{Prototype Implementation and Empirical
+Validation}). &
+Uma empresa, com seis entrevistas. O volume de alertas desejado foi fixado pelos autores
+ao treinar o filtro, e alguns eventos passaram despercebidos. Não mede tempo de resposta. \\
 \addlinespace
-\cite{plant2025}\newline OE 2, 3 e 4 &
-O plano de transição registra o adiamento do compartilhamento de logs
-e do monitoramento automatizado (Tabela 4.5). &
-Caso público. A melhora percebida pela equipe não permite medir o efeito
-das ações adiadas. \\
+\cite{borges2024}\newline OE 1 e 3\newline Categoria (ii) &
+Separa o tempo de detectar uma falha do tempo de repará-la e considera essas medidas
+grosseiras para avaliar escolhas de observabilidade (Seção 4). Em experimentos com
+três tipos de falha, uma alternativa de instrumentação tornou visíveis as três, com 3,05\%
+de custo adicional de processamento, contra 5,33\% de outra (Seção 6). &
+Simulação com aplicação de demonstração. Não envolve equipes nem incidentes reais. \\
 \addlinespace
-\cite{linjama2026}\newline OE 2 e 3 &
-Os fatores F3 e F6 descrevem a cultura DevOps prévia e a ausência de
-legados. A discussão recomenda incorporar alertas à rotina da equipe. &
-Caso público de implantação contínua. A recomendação sobre alertas tem
-alcance distinto dos resultados observados no projeto. \\
+\cite{figueredo2026}\newline OE 2 e 4\newline Categoria (i), por fonte secundária &
+Em 85 artigos, as barreiras citadas foram organizacionais ou institucionais (68;
+80,00\%), técnicas (59; 69,41\%), humanas (58; 68,24\%), socioculturais (57;
+67,06\%), econômicas (34; 40,00\%), de dados e segurança (29; 34,12\%) e legais (23;
+27,06\%) (Tabela 5). &
+Evidência secundária sobre serviços digitais em geral. A frequência de menção não
+mede gravidade. \\
+\addlinespace
+\cite{plant2025}\newline OE 2, 3 e 4\newline Categoria (i), empírico &
+Monitoramento era a categoria de menor média inicial (2,04 em escala de 1 a 5; Seção
+4.2.2) e variou $-0{,}04$ na segunda medição, o que dá 2,00 (Seção 4.3.2). O compartilhamento de
+logs e o monitoramento automatizado foram adiados (Tabela 4.5). &
+Uma equipe de dez pessoas, com cinco respostas na primeira medição, uma delas
+parcial, e oito na segunda. As respostas eram anônimas, sem comparação pareada. Os autores supõem que a primeira medição foi otimista.
+Não mede o efeito das ações adiadas. \\
+\addlinespace
+\cite{linjama2026}\newline OE 2 e 3\newline Categoria (i), empírico &
+Relata sete fatores de motivação, sete benefícios e oito desafios (Tabela 2). Nos
+casos mais eficientes, uma correção chegava à produção em duas a três horas (Seção
+5.2). Os autores recomendam integrar o monitoramento ativo à rotina da equipe para
+que os alertas tenham valor (Seção 6.5). &
+Cinco entrevistas em um projeto sem legado e com cultura DevOps prévia (F3 e F6). A
+parte sobre alertas é recomendação, e não resultado medido. \\
 \end{longtable}
 }
+
+Cinco dos 11 estudos são revisões, com corpora e períodos próprios
+(Tabela~\ref{tab:revisoes}). Azad e Hyrynsalmi~\citeano{azad2023} e Amaro et
+al.~\citeano{amaro2025} pesquisaram o mesmo tema em períodos que coincidem entre
+2017 e 2022 e podem compartilhar fontes primárias. Kosińska et
+al.~\citeano{kosinska2023} e Giamattei et al.~\citeano{giamattei2024} têm temas
+próximos, mas a primeira reúne estudos revisados por pares e a segunda, literatura
+cinzenta. Figueredo Jr. e Silva~\citeano{figueredo2026} tratam de outro objeto.
+
+Para as duas revisões do Eixo 1, os 38 estudos listados por Azad e Hyrynsalmi (Tabela 1
+da obra) foram buscados na lista de referências de Amaro et al.~\citeano{amaro2025}. Seis aparecem nas
+duas. O número é uma estimativa e tende a ser o limite superior, porque Amaro et al. não identificam quais referências formam
+seus 102 documentos. A sobreposição é parcial, e a
+convergência entre as duas não é contada como confirmação independente. Alongi et al.~\citeano{alongi2022} e Hrusto et al.~\citeano{hrusto2021} não constam das
+referências de Kosińska et al.~\citeano{kosinska2023}. As demais listas não foram comparadas.
+
+\begin{table}[htbp]
+\centering
+\caption{Características das cinco revisões secundárias.}\label{tab:revisoes}
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3.3cm}
+  >{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{2.1cm}
+  >{\raggedright\arraybackslash}p{3.1cm}@{}}
+\toprule
+\textbf{Estudo} & \textbf{Corpus} & \textbf{Período das fontes} & \textbf{Data da busca} \\
+\midrule
+\cite{azad2023} & 38 estudos empíricos revisados por pares & 2014--2022 & Início de 2022 \\
+\cite{amaro2025} & 102 documentos sobre capacidades DevOps & 2017--2022 & Novembro de 2022 \\
+\cite{giamattei2024} & 71 ferramentas identificadas em literatura cinzenta & Sem restrição declarada & Agosto de 2022 \\
+\cite{kosinska2023} & 56 estudos primários revisados por pares & 2018--2022 & Não localizada no texto \\
+\cite{figueredo2026} & 85 artigos sobre serviços digitais públicos & 2019--2024 & Agosto e setembro de 2024 \\
+\bottomrule
+\end{tabularx}
+\end{table}
 
 \subsection{Discussão por objetivo}\label{sec:discussao}
 
 \subsubsection{Fundamentos da colaboração e da observabilidade}\label{sec:oe1}
 
-A distinção entre medição e responsabilidade aparece em dois trabalhos
-complementares. A revisão de Amaro et al.~\citeano{amaro2025} situa a medição
-na gestão da infraestrutura. No estudo de caso de Amaro et al.~\citeano{amaro2026},
-conduzido em uma organização privada de software, a adoção de um catálogo interno
-de serviços --- integrado a uma esteira padronizada de entrega e a uma plataforma
-nativa em nuvem --- permitiu explicitar quem responde por cada serviço e esteve
-associada à redução de repositórios sem responsável identificado. Embora os dois
-trabalhos de Amaro et al.~\citeano{amaro2025} e~\citeano{amaro2026} compartilhem a mesma
-equipe de autoria, empregam desenhos distintos (revisão sistemática e estudo de
-caso) e são considerados como contribuições complementares, e não como
-replicações independentes, sem presumir sobreposição de dados primários. Um alerta pode
-indicar o componente afetado sem esclarecer a quem encaminhar o incidente. A literatura técnica descreve como
-produzir e organizar esses dados \cite{kosinska2023,giamattei2024,alongi2022}.
-Ao aproximar os dois conjuntos de estudos, identificam-se duas decisões
-distintas. A primeira é escolher o que o sistema registra. A segunda é
-estabelecer quem interpreta o registro e como a equipe devolve a análise
-ao processo de desenvolvimento. A oportunidade de colaboração surge quando
-a mesma evidência orienta essas duas decisões.
+Os estudos técnicos descrevem como produzir e organizar sinais
+\cite{kosinska2023,giamattei2024,alongi2022,borges2024}. Os de DevOps descrevem como distribuir
+o trabalho entre equipes \cite{azad2023,amaro2025,amaro2026}. No corpus, o contato
+entre os dois conjuntos é estreito. Amaro et al.~\citeano{amaro2025} incluem
+monitoramento e observabilidade como uma entre 37 capacidades. Nenhum dos dez fatores
+de Azad e Hyrynsalmi~\citeano{azad2023} nomeia a observabilidade, e apenas um dos 56 estudos mapeados por Kosińska et
+al.~\citeano{kosinska2023} trata de sua execução por várias equipes. Aproximá-los
+separa duas decisões. A primeira é escolher o que o sistema registra. A segunda é
+definir quem interpreta o registro e como a análise volta ao desenvolvimento.
+
+O caso privado de Amaro et al.~\citeano{amaro2026} trata da segunda decisão. A adoção
+de um catálogo de serviços, junto com uma esteira padronizada e uma plataforma comum,
+esteve associada à queda dos repositórios sem responsável. O escore de recuperação,
+em que valor maior indica desempenho melhor, não superou o nível de 2021: caiu de 77 para 70 em 2022, o que os
+entrevistados associaram à curva de aprendizado da nova esteira, e ficou em 73 em
+2023. São escores internos e agregados, que não permitem ligar uma mudança à outra.
+Eles mostram apenas que definir responsáveis não foi acompanhado, ali, de melhora na
+recuperação. Os dois trabalhos de Amaro et al. têm a mesma autoria e desenhos
+distintos, e por isso são lidos como contribuições complementares, e não como
+replicações independentes.
+
+O registro também tem custo. No relato de Alongi et al.~\citeano{alongi2022}, a
+versão observável exigiu mais código em todas as aplicações comparadas. A decisão de
+instrumentar precisa considerar esse esforço. Borges et al.~\citeano{borges2024}
+acrescentam o custo de execução: nos experimentos, uma alternativa com menor uso de
+processador já tornava visíveis os três tipos de falha testados.
 
 \subsubsection{Desafios no setor público}\label{sec:oe2}
 
-A revisão de Figueredo Jr. e Silva~\citeano{figueredo2026} situa as
-dificuldades institucionais e técnicas em um conjunto amplo de serviços.
-O caso neerlandês mostra uma expressão concreta dessas dificuldades.
-A definição de responsabilidades pelo monitoramento e o compartilhamento de
-eventos dependiam de acordos entre equipes \cite{plant2025}. No caso finlandês, um projeto desenvolvido para o setor público com participação
-da consultoria externa Solita em atividades técnicas e de gestão, a experiência
-prévia com práticas contínuas e a ausência de legados foram apontadas como
-facilitadores da implantação contínua \cite{linjama2026}. Os casos sugerem que a
-experiência da equipe, a distribuição de responsabilidades e as dependências entre sistemas são fatores contextuais relevantes
-ao considerar a adoção de práticas semelhantes em outros órgãos, sem permitir
-atribuir efeito causal isolado a nenhum desses elementos.
+As barreiras organizacionais ou institucionais aparecem em 80\% dos artigos
+revisados por Figueredo Jr. e Silva~\citeano{figueredo2026}, acima das técnicas. O
+caso neerlandês mostra uma expressão concreta desse quadro. Os acordos com a equipe
+de plataforma sobre responsabilidades de monitoramento e compartilhamento de eventos
+foram adiados por dificuldades técnicas e pela prioridade dada a outras capacidades
+\cite{plant2025}. A média da categoria monitoramento, a menor na primeira medição, não
+avançou na segunda, enquanto a da categoria cultura subiu 0,54 ponto. A amostra
+pequena, o número distinto de respostas e a falta de pareamento impedem tratar essa
+diferença como tendência.
+
+O caso finlandês é o de um projeto público desenvolvido com participação da empresa
+Solita \cite{linjama2026}. Seus oito desafios foram: (1)~a falta de entendimento comum
+sobre os termos; (2)~o tamanho da equipe com desenvolvimento paralelo; (3)~a complexidade da
+infraestrutura; (4)~o risco de erros em implantações sem interrupção, sobretudo com mudanças
+de banco de dados; (5)~a instabilidade dos testes de ponta a ponta; (6)~a demora desses
+testes; (7)~a permanência de \emph{feature flags} antigas no código; e (8)~o planejamento
+que elas exigem. Os entrevistados não
+apontaram impedimentos exclusivos do setor público, e sim exigências de ciclo de vida
+longo e de conformidade legal. A cultura DevOps prévia e a ausência de legados foram
+citadas como facilitadores.
+
+Os casos sugerem que a experiência da equipe, a distribuição de responsabilidades e
+as dependências entre sistemas importam ao considerar práticas semelhantes em outros
+órgãos. Eles não permitem atribuir efeito causal isolado a nenhum desses elementos.
 
 \subsubsection{Diagnóstico de incidentes e retorno às equipes}\label{sec:oe3}
 
-Em uma investigação de lentidão, por exemplo, uma métrica de latência pode
-indicar o intervalo afetado. Um rastreamento pode localizar o trecho da
-requisição que concentrou a espera. Os registros de eventos podem então
-ajudar a examinar o que ocorreu naquele serviço. Essa sequência ilustra
-uma possibilidade técnica derivada dos padrões de telemetria
-\cite{giamattei2024,kosinska2023}. Sua utilidade depende da correlação entre
-registros e de uma equipe que possa agir sobre o diagnóstico.
+Os três sinais descritos na Seção~\ref{sec:observabilidade} se complementam no
+diagnóstico, mas a oferta de ferramentas não garante essa combinação. Só 11 das 71
+ferramentas analisadas por Giamattei et al.~\citeano{giamattei2024} reúnem os seis
+padrões. A contagem inclui padrões além dos três sinais e não informa quantas ferramentas os
+correlacionam. Integrar produtos é, portanto, uma possibilidade de projeto, que supõe uma equipe que possa agir
+sobre o diagnóstico. No caso de Hrusto et al.~\citeano{hrusto2021}, essa condição
+faltava: o tempo se perdia na discussão sobre quem resolveria o alerta. O filtro reduziu
+o volume de alertas, sem que o estudo medisse se a resposta ficou mais rápida. Menos
+alertas também não significam melhor cobertura: os autores advertem que o filtro pode deixar
+passar ocorrências isoladas.
 
-O contraste entre os casos públicos delimita essa inferência. Linjama e
-Granlund~\citeano{linjama2026} recomendam integrar o acompanhamento dos
-alertas ao trabalho dos desenvolvedores. Plant et al.~\citeano{plant2025}
-registram o adiamento de ações necessárias a esse acompanhamento. Nenhum
-desses resultados permite quantificar a redução do tempo de diagnóstico
-atribuível à correlação dos três sinais em um órgão brasileiro.
+Os casos públicos delimitam essa inferência. Linjama e
+Granlund~\citeano{linjama2026} afirmam que o valor dos alertas depende de integrar o
+monitoramento ativo à rotina de desenvolvimento, mas o fazem como recomendação. Plant
+et al.~\citeano{plant2025} registram o adiamento das ações que permitiriam esse
+acompanhamento. O prazo de duas a três horas relatado no caso finlandês refere-se à
+entrega de uma correção já identificada, e não ao tempo de diagnóstico. Nenhum desses
+resultados quantifica a redução do tempo de diagnóstico atribuível à correlação dos
+três sinais.
 
 \subsubsection{Governança, segurança e proteção de dados}\label{sec:oe4}
 
-As barreiras de segurança identificadas por Figueredo Jr. e
-Silva~\citeano{figueredo2026} e o adiamento do compartilhamento de registros
-no caso de Plant et al.~\citeano{plant2025} ajudam a delimitar o problema de
-governança. Para interpretar um alerta em conjunto, as equipes precisam
-acordar quais registros podem consultar e com que finalidade. Os estudos
-descrevem o contexto organizacional. No Brasil, a análise dessas decisões
-também exige considerar a legislação aplicável.
+Barreiras de dados e segurança aparecem em 29 dos 85 artigos revisados por Figueredo
+Jr. e Silva~\citeano{figueredo2026}, e barreiras legais, em 23. No caso de Plant et
+al.~\citeano{plant2025}, o que ficou pendente foi um acordo sobre troca de registros.
+Para interpretar um alerta em conjunto, as equipes precisam acordar quais registros
+podem consultar e com que finalidade. No Brasil, essa decisão também exige considerar
+a legislação aplicável.
 
 O acompanhamento do desempenho de um serviço público e a investigação
 técnica de uma requisição atendem a finalidades distintas
@@ -306,50 +427,201 @@ campos coletados orientam decisões sobre acesso e retenção
 \cite{brasil2018}. Em termos de engenharia, uma equipe pode correlacionar
 eventos por identificadores de requisição e restringir o acesso aos dados
 que permitem associá-los a pessoas. A possibilidade de reidentificação
-precisa ser avaliada em cada sistema. Trata-se de uma implicação para o
-projeto da telemetria, sem avaliação empírica da eficácia desse controle
-nos casos examinados.
+precisa ser avaliada em cada sistema. Trata-se de uma implicação normativa e de
+projeto. O OE~4 reúne apenas dois estudos, e nenhum deles avalia controles de
+proteção de dados aplicados à telemetria.
 
 \subsubsection{Força das evidências e lacunas}\label{sec:oe5}
 
-A comparação da Tabela~\ref{tab:evidencias} permite distinguir três decisões
-que uma equipe enfrenta diante de uma falha em um serviço público.
+Lidos em conjunto, os três eixos respondem a perguntas diferentes sobre uma mesma
+falha em um serviço público.
 
-\textbf{O que ocorreu e em qual componente?}
-Os padrões de monitoramento e as ferramentas mapeadas por
-Giamattei et al.~\citeano{giamattei2024} e Kosińska et al.~\citeano{kosinska2023} ajudam a escolher os sinais a coletar.
-O relato de Alongi et al.~\citeano{alongi2022} mostra como reconstruir
-eventos para investigar falhas. Esses trabalhos sustentam a possibilidade
-técnica de investigar o incidente. O tempo até a resposta da equipe
-permanece uma questão distinta.
+\begin{itemize}
+  \item \textbf{O que ocorreu e em qual componente?} O Eixo 2 orienta a escolha dos
+  sinais e a reconstrução dos eventos
+  \cite{giamattei2024,kosinska2023,alongi2022,borges2024}.
+  \item \textbf{Quem pode agir sobre o sinal?} O Eixo 1 trata da colaboração e da
+  responsabilidade por serviço \cite{azad2023,amaro2025,amaro2026}.
+  \item \textbf{Em que condições a resposta é viável?} O Eixo 3 mostra que acordos
+  entre unidades, legados e experiência prévia condicionam a ação
+  \cite{figueredo2026,plant2025,linjama2026}.
+\end{itemize}
 
-\textbf{Quem pode agir sobre o sinal?}
-A colaboração discutida por Azad e Hyrynsalmi~\citeano{azad2023} e a medição na gestão de
-infraestrutura descrita por Amaro et al.~\citeano{amaro2025} convergem em um problema
-prático: a quem encaminhar um alerta. No caso privado de
-Amaro et al.~\citeano{amaro2026}, o catálogo tornou visível a responsabilidade pelos
-serviços. No caso neerlandês, os acordos sobre monitoramento e troca de
-registros foram adiados \cite{plant2025}. Identificar o responsável e
-assegurar que ele tenha acesso aos dados são decisões complementares.
+Dessa articulação deriva uma hipótese operacional: em um serviço público, o tempo entre o
+alerta e o início da intervenção depende também de quem responde pelo serviço e de quem pode
+consultar os registros, e não só da qualidade dos sinais. Suas premissas têm origens
+distintas. A importância da responsabilidade definida vem de estudos fora do setor
+público \cite{azad2023,amaro2026}. Hrusto et al.~\citeano{hrusto2021} descrevem
+o problema correspondente, alertas sem responsável, também em um único caso. A dependência
+de acordos para acessar registros vem de um único caso público \cite{plant2025}. A
+necessidade de integrar os alertas à rotina vem de uma recomendação \cite{linjama2026}. A
+ligação entre essas premissas e o atraso na resposta é inferência deste artigo, da categoria
+(iii). Não se identificou, nos 11 estudos, medição dessa ligação.
 
-\textbf{Em que condições essa resposta é viável?}
-As barreiras institucionais identificadas por Figueredo Jr. e Silva~\citeano{figueredo2026}
-ajudam a interpretar por que um procedimento de resposta pode exigir
-acordos entre unidades. A experiência prévia e a ausência de legados no
-caso finlandês \cite{linjama2026} limitam a transferência dessa experiência
-para órgãos que integram sistemas antigos.
+A articulação dos eixos sugere observar três momentos em cada incidente:
 
-Da comparação deriva uma hipótese teórica: mesmo quando a equipe localiza
-a falha, a resposta pode atrasar se quem recebe o alerta depende de outra
-unidade para acessar os registros ou autorizar uma intervenção. Uma forma
-de testar essa hipótese seria distinguir o tempo entre o alerta e a
-localização da falha daquele entre a localização e o início da intervenção.
-Os dois casos públicos não mediram esse efeito.
+\begin{itemize}
+  \item \textbf{Alerta ($t_0$):} horário de emissão do primeiro alerta depois associado ao
+  incidente. Se a falha chegou por um usuário, vale o horário do relato, com a origem anotada.
+  \item \textbf{Localização ($t_1$):} horário do primeiro registro em que a equipe aponta o
+  componente de origem, desde que a análise posterior o confirme.
+  \item \textbf{Início da intervenção ($t_2$):} horário da primeira ação sobre o ambiente para
+  conter ou corrigir a falha, inclusive as provisórias, como reiniciar o serviço ou
+  desfazer uma implantação.
+\end{itemize}
+
+Esses momentos delimitam dois intervalos, de $t_0$ a $t_1$ e de $t_1$ a $t_2$. As relações da
+Figura~\ref{fig:hipotese} e da Tabela~\ref{tab:intervalos} são hipóteses deste artigo, e não
+achados dos estudos. Elas não são exclusivas de um intervalo. Se a equipe não pode consultar
+os registros de outra unidade, a própria localização trava, por mais completos que sejam os
+sinais. A qualidade da telemetria, por sua vez, pode influir na escolha da intervenção e na
+segurança para iniciá-la.
+
+A ordem dos momentos também pode mudar. Uma equipe pode reiniciar um serviço para conter o
+impacto antes de saber onde está a falha. Nesse caso, $t_2$ antecede $t_1$, o segundo
+intervalo não se aplica. Convém relatar quantos incidentes seguem essa ordem e analisar todos,
+com ou sem inversão, também pelo tempo de $t_0$ a $t_2$.
+
+Nem todo incidente fornece os três horários, e um estudo futuro precisa decidir antes da coleta
+como tratar esses casos. Propõe-se manter no conjunto, com o motivo e o tempo até o encerramento, os incidentes sem
+$t_1$ confirmado, sem intervenção ou com recuperação espontânea. Se houver vários componentes, $t_1$ é o
+do primeiro confirmado, e os demais são registrados. Alertas automáticos e relatos de usuários são
+analisados em separado, porque no relato parte da demora ocorre antes de $t_0$. Descartar os
+registros incompletos enviesaria a comparação, já que tenderiam a sair os incidentes mais difíceis de
+localizar e os que se resolveram sozinhos. São sugestões, e não regras testadas.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  font=\footnotesize,
+  marco/.style={circle, fill, inner sep=2pt},
+  barra/.style={draw, rounded corners=2pt, minimum height=0.55cm, inner sep=2pt, align=center},
+  seta/.style={-{Stealth[length=2.2mm]}, thick}
+]
+\draw[seta] (0,0) -- (12.6,0);
+\node[marco] (t0) at (0.6,0) {};
+\node[marco] (t1) at (6.6,0) {};
+\node[marco] (t2) at (12,0) {};
+\node[above=2pt of t0, align=center] (l0) {$t_0$\\alerta};
+\node[above=2pt of t1, align=center] {$t_1$\\localização};
+\node[above=2pt of t2, align=center] (l2) {$t_2$\\intervenção};
+\draw[seta, dashed] (l0.north) to[out=35, in=145, looseness=0.45]
+  node[above] {contenção provisória antes da localização} (l2.north);
+\node[barra, anchor=west, minimum width=11.4cm] at (0.6,-0.75) {acesso aos registros e definição de responsáveis};
+\node[barra, anchor=west, minimum width=6cm] at (0.6,-1.5) {qualidade e correlação dos sinais};
+\node[barra, dashed, anchor=west, minimum width=5.3cm] at (6.7,-1.5) {escolha e segurança da ação};
+\node[barra, anchor=west, minimum width=5.4cm] at (6.6,-2.25) {autorização para agir};
+\end{tikzpicture}
+\caption{Momentos do incidente e condições da hipótese. A barra tracejada indica a influência
+menos direta dos sinais. Esquema para estudos futuros, ainda não testado.}\label{fig:hipotese}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\caption{Intervalos propostos, condições e medidas mais próximas.}\label{tab:intervalos}
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2.5cm}
+  >{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X
+  >{\raggedright\arraybackslash}p{3.5cm}@{}}
+\toprule
+\textbf{Intervalo} & \textbf{Condições da hipótese} & \textbf{Explicações concorrentes a registrar} & \textbf{Medida mais próxima} \\
+\midrule
+$t_0$ a $t_1$ & Qualidade e correlação dos sinais; acesso aos registros; definição de quem investiga &
+Complexidade do sistema; experiência da equipe; volume de alertas & Tempo de engajamento (TTE), que cobre só a parte até acionar a equipe certa \\
+\addlinespace
+$t_1$ a $t_2$ & Definição de quem corrige; autorização para agir; sinais que orientem a escolha da ação &
+Rito de aprovação de mudanças; contratos com terceiros; falta de entrega automatizada ou de
+reversão segura; sistemas legados & Trecho inicial do tempo de mitigação (TTM) ou de recuperação (MTTR) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Dividir o tempo de um incidente não é novidade. Chen et al.~\citeano{chen2020}, em um estudo
+de incidentes na Microsoft, separam o tempo de detectar (TTD), o de acionar a
+equipe responsável correta (TTE) e o de mitigar o impacto (TTM), e relatam que incidentes são
+frequentemente atribuídos à equipe errada. Definem também o tempo de avisar os demais serviços
+afetados (TTB). Descrevem ainda soluções de contorno aplicadas
+primeiro, para reduzir logo o impacto. Wang et al.~\citeano{wang2023} estudam 20 sistemas da mesma
+empresa e distinguem o período até a triagem inicial, o de reatribuição do incidente e o
+gasto depois de identificada a equipe responsável, que também se mostrou custoso. Definir
+responsáveis, portanto, não elimina a espera. Amaro, Pereira e Mira da
+Silva~\citeano{amaro2024} definem o tempo médio de detecção (MTTD), que termina perto de onde o
+primeiro intervalo começa, e o de recuperação (MTTR), que tende a englobar os dois. São
+aproximações, e não equivalências.
+Borges et al.~\citeano{borges2024} também distinguem detecção e reparo.
+
+\begin{table}[!htbp]
+\centering
+\caption{Comparação da síntese com oito, nove e onze estudos.}\label{tab:sensibilidade}
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{4.4cm}
+  >{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{3.1cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Conclusão} & \textbf{Com oito} & \textbf{Com nove} & \textbf{Com onze} \\
+\midrule
+Estudos por objetivo (OE~1 a OE~4) & 5, 5, 4 e 2 & 6, 5, 5 e 2 & 7, 6, 7 e 2 \\
+\addlinespace
+Escolher o sinal e definir quem age são decisões distintas (OE~1) & Mantida & Mantida & Mantida \\
+\addlinespace
+Instrumentar tem custo (OE~1) & \textbf{Perdida} & Só em linhas de código \cite{alongi2022} & Também em processamento \cite{borges2024} \\
+\addlinespace
+Barreiras organizacionais no setor público (OE~2) & Mantida & Mantida & Mantida \\
+\addlinespace
+Alertas ficam sem responsável (OE~2 e OE~3) & \textbf{Perdida} & \textbf{Perdida} & Um caso privado \cite{hrusto2021} \\
+\addlinespace
+O valor do sinal depende da rotina e de quem age (OE~3) & Mantida & Mantida & Mantida, com mais um caso \\
+\addlinespace
+Acesso e proteção de dados (OE~4) & Mantida & Mantida & Mantida \\
+\addlinespace
+Hipótese dos dois intervalos (OE~5) & Com menos apoio & Com menos apoio & Mais um caso compatível, sem medida de tempo \cite{hrusto2021} \\
+\addlinespace
+Medidas de tempo são grosseiras para avaliar observabilidade (OE~5) & \textbf{Perdida} & \textbf{Perdida} & Uma fonte \cite{borges2024} \\
+\addlinespace
+Falta medição em órgãos públicos brasileiros (OE~5) & Mantida & Mantida & Mantida \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Este artigo não propõe, portanto, uma nova métrica nem um novo modelo de incidentes. A
+proposta também se apoia em ideias já presentes no corpus. Plant et al.~\citeano{plant2025}
+tratam o alinhamento entre contexto e capacidades como a aderência da equipe a um perfil (Seção 2.1
+da obra) e incluem no contexto o nível de regulação e a dependência entre departamentos (Seção
+4.2.1). Amaro et al.~\citeano{amaro2026} partem da teoria dos sistemas sociotécnicos, segundo a
+qual tecnologia e organização precisam ser ajustadas em conjunto (Seção 2.3 da obra). Os dois
+observam a equipe ou a adoção de DevOps. Aqui, a mesma lógica é levada ao incidente, para
+perguntar em que trecho cada condição pesa.
+
+A hipótese se aplica quando a investigação ou a correção depende de mais de uma unidade ou de
+empresa contratada e quando o acesso aos registros ou a autorização para agir segue regra que a
+equipe de atendimento não altera sozinha. Isso pode ocorrer também em empresas. No setor
+público, essas regras podem vir de norma interna, contrato ou acordo entre unidades, e
+registrá-las evita atribuir à ferramenta um atraso institucional, ou o contrário. A hipótese
+perderia apoio se, em incidentes comparáveis, o tempo não variasse com a definição de
+responsáveis e com o acesso concedido.
+
+A inclusão de Hrusto et al. e de Borges et al. ocorreu depois de formulada a hipótese. A
+Tabela~\ref{tab:sensibilidade} compara a síntese com os onze estudos, com os nove da seleção de
+outubro e com os oito que restam na leitura literal de CE2, também sem Alongi et al.
+Sem Hrusto et al. e Borges et al., perdem-se o relato de alertas sem responsável, o custo de
+processamento e a crítica às medidas de tempo. Sem Alongi et al., perde-se também toda a evidência sobre o
+custo de instrumentar. A hipótese ainda pode ser formulada nos três cenários, mas com oito ou nove
+estudos se apoia em uma revisão, um caso privado, um caso público e uma recomendação
+\cite{azad2023,amaro2026,plant2025,linjama2026}.
 
 A colaboração prévia, a automação das entregas e a configuração do ambiente
 são explicações alternativas para os ganhos percebidos nos casos.
-A composição da amostra, as exclusões discutidas na
+A composição da amostra, as decisões de seleção discutidas na
 Seção~\ref{sec:avaliacao} e as limitações da Seção~\ref{sec:limitacoes-metodo}
-restringem o alcance do resultado. Entre os nove estudos, permanece sem
+restringem o alcance do resultado. Entre os 11 estudos, permanece sem
 resposta a magnitude do efeito da observabilidade sobre incidentes em
-serviços públicos brasileiros.
+serviços públicos brasileiros. Fora do corpus, há experiência brasileira documentada. No
+Tribunal de Contas da União (TCU), Luz, Pinto e Bonifácio~\citeano{luz2018} relatam que
+automatizar a implantação não encerrou os conflitos entre desenvolvimento e operações. Mesmo
+depois da adoção de DevOps, normas internas reservavam ao setor de operações os problemas de infraestrutura das
+aplicações, em contraste com a responsabilidade compartilhada (Seção 4.2 da obra). É um
+exemplo de regra que a equipe não altera sozinha, em relato de caso em que um dos autores trabalha no
+órgão. Na Secretaria de Estado da Tributação do Rio
+Grande do Norte, a equipe de operações
+acompanhou o ambiente por registros centralizados, identificou gargalos e ajustou a
+infraestrutura (Seção 5.1 da obra) \cite{silva2022}. Nenhum dos dois mede tempo de
+diagnóstico ou de resposta a incidentes, e por isso não preenchem essa lacuna.

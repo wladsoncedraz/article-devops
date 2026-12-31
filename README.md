@@ -30,7 +30,7 @@ Brasileira de Computação), no Projeto Integrador da Pós-graduação em DevOps
 
 | Seção | Situação |
 |---|---|
-| Resumo | Síntese narrativa dos nove estudos e limites da análise |
+| Resumo | Síntese narrativa dos onze estudos e limites da análise |
 | 1. Introdução | Problema, objetivos e contribuição |
 | 2. Revisão bibliográfica | Cultura DevOps, observabilidade e setor público |
 | 3. Metodologia | Busca e triagem iniciais parcialmente documentadas. Avaliação formal de viés ausente |
@@ -46,8 +46,9 @@ dos arquivos de apoio não a determinam.
 
 Os critérios e o processo de seleção ficam na seção 3; os resultados da seleção
 e suas tabelas ficam na seção 4. O resumo editorial de Gomes et al. (2025) é usado
-como referência conceitual complementar, fora dos nove estudos aprovados.
-Gomes e Kumar permanecem registrados como textos integrais não recuperados.
+como referência conceitual complementar, fora dos estudos incluídos.
+Gall e Pigni, Gomes et al. e Kumar et al. permanecem registrados como textos
+integrais não recuperados.
 
 O checklist PRISMA acompanha essas localizações e identifica os relatos ainda
 parciais. Os quantitativos por etapa e o fluxograma completo dependem da
